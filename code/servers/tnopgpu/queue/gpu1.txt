@@ -1,0 +1,32 @@
+cd ../data_gen && ../venv/bin/python gen_decay.py --N 4096 --ntraj 2 --B 1 --seed0 2000 --out /root/tnop/data/decay/N4096_test --dt_save 0.25 --nframes 33 >> ../logs/gen_decay.out 2>&1
+cd ../data_gen && ../venv/bin/python gen_decay.py --N 512 --ntraj 64 --B 16 --seed0 3000 --out /root/tnop/data/decay/N512_train --dt_save 0.25 --nframes 33 >> ../logs/gen_decay.out 2>&1
+cd ../data_gen && ../venv/bin/python gen_decay.py --N 1024 --ntraj 48 --B 4 --seed0 4000 --out /root/tnop/data/decay/N1024_train --dt_save 0.25 --nframes 33 >> ../logs/gen_decay.out 2>&1
+cd ../data_gen && ../venv/bin/python gen_kolmogorov.py 1024 2.5e-4 8 4 6000 /root/tnop/data/kolmo_nu2.5e-4_N1024 30 30 0.2 > ../logs/gen_kolmo_nu2.5e-4_N1024.out 2>&1
+bash ocean_runq3.sh 1 /root/tnop/queue/ocean_jobs2.txt /root/tnop/queue/ocean_claims2 > ../logs/ocean_runq_gpu1.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method direct --name direct_s3 --seed 3 > ../logs/ocean_direct_s3.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method disp --name disp_s3 --seed 3 > ../logs/ocean_disp_s3.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method direct --name direct_s4 --seed 4 > ../logs/ocean_direct_s4.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method disp --name disp_s4 --seed 4 > ../logs/ocean_disp_s4.out 2>&1
+OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval5_drifter.out 2>&1
+../venv/bin/python ocean_train.py --method disp --name disp_plain_s3 --seed 3 --base none --epochs 12 > ../logs/ocean_disp_plain_s3.out 2>&1
+../venv/bin/python ocean_train.py --method disp --name disp_plain_s4 --seed 4 --base none --epochs 12 > ../logs/ocean_disp_plain_s4.out 2>&1
+while [ ! -f /root/tnop/results/ocean/disp_plain_s1.json ] || [ ! -f /root/tnop/results/ocean/disp_plain_s2.json ]; do sleep 30; done; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval6_drifter.out 2>&1
+OCEAN_RESULTS=/root/tnop/results/ocean ../venv/bin/python ocean_train.py --epochs 18 --method flowmap --name flowmap_nrt_s2 --seed 2 --dt 0 --stride 1 > ../logs/ocean_flowmap_nrt_s2.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap --name flowmap_free_s2 --seed 2 --free 1 > ../logs/ocean_flowmap_free_s2.out 2>&1
+while [ ! -f /root/tnop/results/ocean/flowmap_free_s1.json ]; do sleep 30; done; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py grid --stride 2 > ../logs/ocean_eval7_grid.out 2>&1; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval7_drifter.out 2>&1
+../venv/bin/python ocean_train.py --epochs 18 --method flowmap --name flowmap_nrt_s4 --seed 4 --dt 0 --stride 1 > ../logs/ocean_flowmap_nrt_s4.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap --name flowmap_free_s4 --seed 4 --free 1 > ../logs/ocean_flowmap_free_s4.out 2>&1
+while [ ! -f /root/tnop/results/ocean/flowmap_free_s3.json ]; do sleep 30; done; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py grid --stride 2 > ../logs/ocean_eval8_grid.out 2>&1; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval8_drifter.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap --width 64 --name flowmap_w64_s1 --seed 1 > ../logs/ocean_flowmap_w64_s1.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method direct --width 64 --name direct_w64_s1 --seed 1 > ../logs/ocean_direct_w64_s1.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method ar --width 64 --name ar_w64_s1 --seed 1 --ckpt 1 > ../logs/ocean_ar_w64_s1.out 2>&1
+OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval9_drifter.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap --width 64 --name flowmap_w64_s3 --seed 3 > ../logs/ocean_flowmap_w64_s3.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method direct --width 64 --name direct_w64_s3 --seed 3 > ../logs/ocean_direct_w64_s3.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method ar --width 64 --name ar_w64_s3 --seed 3 --ckpt 1 > ../logs/ocean_ar_w64_s3.out 2>&1
+OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval10_drifter.out 2>&1
+while ! grep -q frozen_bwd7 /root/tnop/results/ocean/qg_fit.json 2>/dev/null; do sleep 60; done; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval11_drifter.out 2>&1
+while [ ! -f /root/tnop/results/ocean/qg_fit3.done ]; do sleep 60; done; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter > ../logs/ocean_eval11_drifter.out 2>&1
+../venv/bin/python ocean_qg.py cache 1 3 > ../logs/ocean_qg_cache_p1.out 2>&1
+while [ $(ls /root/tnop/data/ocean/qg_cache/train_p?.json 2>/dev/null | wc -l) -lt 3 ]; do sleep 30; done; ../venv/bin/python ocean_train.py --epochs 12 --method qgc --name qgc_s1 --seed 1 > ../logs/ocean_qgc_s1.out 2>&1; ../venv/bin/python ocean_train.py --epochs 12 --method qgc --name qgc_s4 --seed 4 > ../logs/ocean_qgc_s4.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap_qg --name flowmap_qg_s1 --seed 1 > ../logs/ocean_flowmap_qg_s1.out 2>&1; ../venv/bin/python ocean_train.py --epochs 12 --method flowmap_qg --name flowmap_qg_s4 --seed 4 > ../logs/ocean_flowmap_qg_s4.out 2>&1

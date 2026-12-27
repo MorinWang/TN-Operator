@@ -1,0 +1,8 @@
+key,value
+N,1024
+nu,3.125e-05
+t0,1.0
+dt_save,0.125
+nframes,65
+kp,24.0
+maps,True

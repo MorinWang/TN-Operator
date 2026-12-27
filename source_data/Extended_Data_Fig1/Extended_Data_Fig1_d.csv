@@ -1,0 +1,18 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"Gates lower one bond, not the field",xtick,No gates,,Truncation error (%),0.0,0.0,,
+0,"Gates lower one bond, not the field",xtick,One shared gate,,Truncation error (%),1.0,0.0,,
+0,"Gates lower one bond, not the field",xtick,"One gate
+per block",,Truncation error (%),2.0,0.0,,
+0,"Gates lower one bond, not the field",ytick,0,,Truncation error (%),0.0,0.0,,
+0,"Gates lower one bond, not the field",ytick,5,,Truncation error (%),0.0,5.0,,
+0,"Gates lower one bond, not the field",ytick,10,,Truncation error (%),0.0,10.0,,
+0,"Gates lower one bond, not the field",ytick,15,,Truncation error (%),0.0,15.0,,
+0,"Gates lower one bond, not the field",ytick,20,,Truncation error (%),0.0,20.0,,
+0,"Gates lower one bond, not the field",ytick,25,,Truncation error (%),0.0,25.0,,
+0,"Gates lower one bond, not the field",ytick,30,,Truncation error (%),0.0,30.0,,
+0,"Gates lower one bond, not the field",bar,The bond the gates act on,,Truncation error (%),-0.39,0,0.38,5.390000000000001
+0,"Gates lower one bond, not the field",bar,The bond the gates act on,,Truncation error (%),0.6100000000000001,0,0.38,5.33
+0,"Gates lower one bond, not the field",bar,The bond the gates act on,,Truncation error (%),1.61,0,0.38,2.33
+0,"Gates lower one bond, not the field",bar,Whole field,,Truncation error (%),0.009999999999999981,0,0.38000000000000006,17.330000000000002
+0,"Gates lower one bond, not the field",bar,Whole field,,Truncation error (%),1.01,0,0.38000000000000006,nan
+0,"Gates lower one bond, not the field",bar,Whole field,,Truncation error (%),2.0100000000000002,0,0.38000000000000006,17.330000000000002

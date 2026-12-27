@@ -1,0 +1,114 @@
+../venv/bin/python vlasov4d.py --N 64 --state qtt --rank 64 --chi 64 --eps 1e-3 --steps 120 --save_every 20 --ref dense_N64 --tag os_N64_c64 > ../logs/vlasov_os_N64_c64.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --tag os_qtt_N4096_c128 > ../logs/mix_os_qtt_N4096_c128.out 2>&1
+../venv/bin/python analyze_mix.py > ../logs/analyze_mix.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 32 --chi 32 --scheme os --tag lag_qtt_N1024_os_c32 > ../logs/mix_stab_os_c32.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 48 --chi 32 --scheme sq --tag lag_qtt_N1024_sq_c32 > ../logs/mix_stab_sq_c32.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 64 --chi 64 --scheme os --tag lag_qtt_N1024_os_c64 > ../logs/mix_stab_os_c64.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 96 --chi 64 --scheme sq --tag lag_qtt_N1024_sq_c64 > ../logs/mix_stab_sq_c64.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 96 --chi 96 --scheme os --tag lag_qtt_N1024_os_c96 > ../logs/mix_stab_os_c96.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 144 --chi 96 --scheme sq --tag lag_qtt_N1024_sq_c96 > ../logs/mix_stab_sq_c96.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 128 --chi 128 --scheme os --tag lag_qtt_N1024_os_c128 > ../logs/mix_stab_os_c128.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --state qtt --rank 192 --chi 128 --scheme sq --tag lag_qtt_N1024_sq_c128 > ../logs/mix_stab_sq_c128.out 2>&1
+../venv/bin/python analyze_mix.py > ../logs/analyze_mix_stab.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state dense --tag lag_dense_N2048 > ../logs/mix_lag_dense_N2048.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme os --tag lag_qtt_N2048_os_c48 > ../logs/mix_stab2_os_c48.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 72 --chi 48 --scheme sq --tag lag_qtt_N2048_sq_c48 > ../logs/mix_stab2_sq_c48.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme os --tag lag_qtt_N2048_os_c64 > ../logs/mix_stab2_os_c64.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 64 --scheme sq --tag lag_qtt_N2048_sq_c64 > ../logs/mix_stab2_sq_c64.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme os --tag lag_qtt_N2048_os_c96 > ../logs/mix_stab2_os_c96.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 144 --chi 96 --scheme sq --tag lag_qtt_N2048_sq_c96 > ../logs/mix_stab2_sq_c96.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme os --tag lag_qtt_N2048_os_c128 > ../logs/mix_stab2_os_c128.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 192 --chi 128 --scheme sq --tag lag_qtt_N2048_sq_c128 > ../logs/mix_stab2_sq_c128.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 96 --chi 64 --scheme sq --tag lag_qtt_N4096_sq_c64 > ../logs/mix_stab4_sq_c64.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 64 --chi 64 --scheme os --tag lag_qtt_N4096_os_c64 > ../logs/mix_stab4_os_c64.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 144 --chi 96 --scheme sq --tag lag_qtt_N4096_sq_c96 > ../logs/mix_stab4_sq_c96.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 96 --chi 96 --scheme os --tag lag_qtt_N4096_os_c96 > ../logs/mix_stab4_os_c96.out 2>&1
+../venv/bin/python analyze_mix.py > ../logs/analyze_mix_stab2.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state dense --ckpt lag_Nc64_K4 --Da 1 --tag dense_N4096_Da1 > ../logs/react_dense_Da1.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --ckpt lag_Nc64_K4 --rank 192 --chi 192 --Da 1 --tag osc_N4096_Da1 > ../logs/react_osc_Da1.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state dense --ckpt lag_Nc64_K4 --Da 10 --tag dense_N4096_Da10 > ../logs/react_dense_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --ckpt lag_Nc64_K4 --rank 192 --chi 192 --Da 10 --tag osc_N4096_Da10 > ../logs/react_osc_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state dense --ckpt lag_Nc64_K4 --Da 100 --tag dense_N4096_Da100 > ../logs/react_dense_Da100.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --ckpt lag_Nc64_K4 --rank 192 --chi 192 --Da 100 --tag osc_N4096_Da100 > ../logs/react_osc_Da100.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state dense --seed 2001 --tag ms_dense_N2048_s2001 > ../logs/ms_dense_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2001 --tag ms_os_N2048_c64_s2001 > ../logs/ms_os_c64_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2001 --tag ms_os_N2048_c128_s2001 > ../logs/ms_os_c128_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 192 --chi 192 --scheme os --seed 2001 --tag ms_os_N2048_c192_s2001 > ../logs/ms_os_c192_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2001 --tag ms_sq_N2048_c128_s2001 > ../logs/ms_sq_c128_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state dense --seed 2002 --tag ms_dense_N2048_s2002 > ../logs/ms_dense_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2002 --tag ms_os_N2048_c64_s2002 > ../logs/ms_os_c64_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2002 --tag ms_os_N2048_c128_s2002 > ../logs/ms_os_c128_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 192 --chi 192 --scheme os --seed 2002 --tag ms_os_N2048_c192_s2002 > ../logs/ms_os_c192_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2002 --tag ms_sq_N2048_c128_s2002 > ../logs/ms_sq_c128_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state dense --seed 2003 --tag ms_dense_N2048_s2003 > ../logs/ms_dense_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2003 --tag ms_os_N2048_c64_s2003 > ../logs/ms_os_c64_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2003 --tag ms_os_N2048_c128_s2003 > ../logs/ms_os_c128_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 192 --chi 192 --scheme os --seed 2003 --tag ms_os_N2048_c192_s2003 > ../logs/ms_os_c192_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2003 --tag ms_sq_N2048_c128_s2003 > ../logs/ms_sq_c128_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state dense --seed 2004 --tag ms_dense_N2048_s2004 > ../logs/ms_dense_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2004 --tag ms_os_N2048_c64_s2004 > ../logs/ms_os_c64_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2004 --tag ms_os_N2048_c128_s2004 > ../logs/ms_os_c128_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 192 --chi 192 --scheme os --seed 2004 --tag ms_os_N2048_c192_s2004 > ../logs/ms_os_c192_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2004 --tag ms_sq_N2048_c128_s2004 > ../logs/ms_sq_c128_2004.out 2>&1
+../venv/bin/python analyze_ms.py > ../logs/analyze_ms_2048.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state dense --seed 2001 --tag ms_dense_N4096_s2001 > ../logs/ms4_dense_2001.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2001 --tag ms_os_N4096_c64_s2001 > ../logs/ms4_os_c64_2001.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2001 --tag ms_os_N4096_c128_s2001 > ../logs/ms4_os_c128_2001.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 256 --chi 256 --scheme os --seed 2001 --tag ms_os_N4096_c256_s2001 > ../logs/ms4_os_c256_2001.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2001 --tag ms_sq_N4096_c128_s2001 > ../logs/ms4_sq_c128_2001.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state dense --seed 2002 --tag ms_dense_N4096_s2002 > ../logs/ms4_dense_2002.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2002 --tag ms_os_N4096_c64_s2002 > ../logs/ms4_os_c64_2002.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2002 --tag ms_os_N4096_c128_s2002 > ../logs/ms4_os_c128_2002.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 256 --chi 256 --scheme os --seed 2002 --tag ms_os_N4096_c256_s2002 > ../logs/ms4_os_c256_2002.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2002 --tag ms_sq_N4096_c128_s2002 > ../logs/ms4_sq_c128_2002.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state dense --seed 2003 --tag ms_dense_N4096_s2003 > ../logs/ms4_dense_2003.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2003 --tag ms_os_N4096_c64_s2003 > ../logs/ms4_os_c64_2003.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2003 --tag ms_os_N4096_c128_s2003 > ../logs/ms4_os_c128_2003.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 256 --chi 256 --scheme os --seed 2003 --tag ms_os_N4096_c256_s2003 > ../logs/ms4_os_c256_2003.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2003 --tag ms_sq_N4096_c128_s2003 > ../logs/ms4_sq_c128_2003.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state dense --seed 2004 --tag ms_dense_N4096_s2004 > ../logs/ms4_dense_2004.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 64 --chi 64 --scheme os --seed 2004 --tag ms_os_N4096_c64_s2004 > ../logs/ms4_os_c64_2004.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme os --seed 2004 --tag ms_os_N4096_c128_s2004 > ../logs/ms4_os_c128_2004.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 256 --chi 256 --scheme os --seed 2004 --tag ms_os_N4096_c256_s2004 > ../logs/ms4_os_c256_2004.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --state qtt --rank 128 --chi 128 --scheme sq --seed 2004 --tag ms_sq_N4096_c128_s2004 > ../logs/ms4_sq_c128_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme os --seed 2001 --tag ms_os_N2048_c48_s2001 > ../logs/ms_os_c48_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme sq --seed 2001 --tag ms_sq_N2048_c48_s2001 > ../logs/ms_sq_c48_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme os --seed 2001 --tag ms_os_N2048_c96_s2001 > ../logs/ms_os_c96_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme sq --seed 2001 --tag ms_sq_N2048_c96_s2001 > ../logs/ms_sq_c96_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme os --seed 2002 --tag ms_os_N2048_c48_s2002 > ../logs/ms_os_c48_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme sq --seed 2002 --tag ms_sq_N2048_c48_s2002 > ../logs/ms_sq_c48_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme os --seed 2002 --tag ms_os_N2048_c96_s2002 > ../logs/ms_os_c96_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme sq --seed 2002 --tag ms_sq_N2048_c96_s2002 > ../logs/ms_sq_c96_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme os --seed 2003 --tag ms_os_N2048_c48_s2003 > ../logs/ms_os_c48_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme sq --seed 2003 --tag ms_sq_N2048_c48_s2003 > ../logs/ms_sq_c48_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme os --seed 2003 --tag ms_os_N2048_c96_s2003 > ../logs/ms_os_c96_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme sq --seed 2003 --tag ms_sq_N2048_c96_s2003 > ../logs/ms_sq_c96_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme os --seed 2004 --tag ms_os_N2048_c48_s2004 > ../logs/ms_os_c48_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 48 --chi 48 --scheme sq --seed 2004 --tag ms_sq_N2048_c48_s2004 > ../logs/ms_sq_c48_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme os --seed 2004 --tag ms_os_N2048_c96_s2004 > ../logs/ms_os_c96_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 96 --chi 96 --scheme sq --seed 2004 --tag ms_sq_N2048_c96_s2004 > ../logs/ms_sq_c96_2004.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme sq --seed 2001 --tag ms_sq_N2048_c64_s2001 > ../logs/ms_sq_c64_2001.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme sq --seed 2002 --tag ms_sq_N2048_c64_s2002 > ../logs/ms_sq_c64_2002.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme sq --seed 2003 --tag ms_sq_N2048_c64_s2003 > ../logs/ms_sq_c64_2003.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --state qtt --rank 64 --chi 64 --scheme sq --seed 2004 --tag ms_sq_N2048_c64_s2004 > ../logs/ms_sq_c64_2004.out 2>&1
+../venv/bin/python analyze_ms.py > ../logs/analyze_ms.out 2>&1
+OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 14 --maps true --state qtt --rank 384 --chi 384 --tag tt_true_L14_r384 > ../logs/ocean_tt_L14_r384.out 2>&1
+OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 14 --maps true --state qtt --rank 512 --chi 512 --tag tt_true_L14_r512 > ../logs/ocean_tt_L14_r512.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method ar --name ar_s3 --seed 3 --ckpt 1 > ../logs/ocean_ar_s3.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method ar --name ar_s4 --seed 4 --ckpt 1 > ../logs/ocean_ar_s4.out 2>&1
+OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 14 --maps true --state qtt --rank 768 --chi 768 --tag tt_true_L14_r768 > ../logs/ocean_tt_L14_r768.out 2>&1
+OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 14 --maps true --state qtt --rank 1024 --chi 1024 --tag tt_true_L14_r1024 > ../logs/ocean_tt_L14_r1024.out 2>&1; ../venv/bin/python ocean_ttconv.py 16384 tt_true_L14 tt_true_L14_r384 tt_true_L14_r512 tt_true_L14_r768 tt_true_L14_r1024 > ../logs/ocean_ttconv_1024.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap --width 64 --name flowmap_w64_s2 --seed 2 > ../logs/ocean_flowmap_w64_s2.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method direct --width 64 --name direct_w64_s2 --seed 2 > ../logs/ocean_direct_w64_s2.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method ar --width 64 --name ar_w64_s2 --seed 2 --ckpt 1 > ../logs/ocean_ar_w64_s2.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap --width 64 --name flowmap_w64_s4 --seed 4 > ../logs/ocean_flowmap_w64_s4.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method direct --width 64 --name direct_w64_s4 --seed 4 > ../logs/ocean_direct_w64_s4.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method ar --width 64 --name ar_w64_s4 --seed 4 --ckpt 1 > ../logs/ocean_ar_w64_s4.out 2>&1
+../venv/bin/python ocean_qg.py fit > ../logs/ocean_qg_fit.out 2>&1
+../venv/bin/python ocean_qg.py fit 15:1000 25:1000 15:3000 25:3000 > ../logs/ocean_qg_fit2.out 2>&1
+../venv/bin/python ocean_qg.py fit 25:10000 15:10000 40:3000 40:10000 25:30000 > ../logs/ocean_qg_fit3.out 2>&1; touch /root/tnop/results/ocean/qg_fit3.done
+../venv/bin/python ocean_qg.py cache 2 3 > ../logs/ocean_qg_cache_p2.out 2>&1
+while [ $(ls /root/tnop/data/ocean/qg_cache/train_p?.json 2>/dev/null | wc -l) -lt 3 ]; do sleep 30; done; ../venv/bin/python ocean_train.py --epochs 12 --method qgc --name qgc_s2 --seed 2 > ../logs/ocean_qgc_s2.out 2>&1
+while [ $(ls /root/tnop/results/ocean/qgc_s?.json 2>/dev/null | wc -l) -lt 5 ]; do sleep 60; done; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py grid --stride 2 > ../logs/ocean_eval12_grid.out 2>&1
+../venv/bin/python ocean_train.py --epochs 12 --method flowmap_qg --name flowmap_qg_s2 --seed 2 > ../logs/ocean_flowmap_qg_s2.out 2>&1
+while [ $(ls /root/tnop/results/ocean/flowmap_qg_s?.json 2>/dev/null | wc -l) -lt 5 ]; do sleep 60; done; OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py grid --stride 2 > ../logs/ocean_eval13_grid.out 2>&1

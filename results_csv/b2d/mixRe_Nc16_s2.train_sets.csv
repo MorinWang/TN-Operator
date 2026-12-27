@@ -1,0 +1,4 @@
+key,dir,N,nu,ntraj,samples
+0,/root/tnop/data/decay/N256_train,256,0.0005,92,1472
+1,/root/tnop/data/decay/N512_train,512,0.000125,60,960
+2,/root/tnop/data/decay/N1024_train,1024,3.125e-05,44,704

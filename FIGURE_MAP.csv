@@ -1,0 +1,128 @@
+figure,panel,source data file,rows,images,panel name in the plotting code,script that draws the panel,script that assembles the figure
+Fig1,a,Fig1/Fig1_a.csv,6683,1,f1_a_flow,fig1.py fig_law.py,fig_law.py
+Fig1,b,Fig1/Fig1_b.csv,3,3,f1_b_field,fig1.py fig_law.py,fig_law.py
+Fig1,c,Fig1/Fig1_c.csv,4,1,law_c_sketch,fig_law.py,fig_law.py
+Fig1,d,Fig1/Fig1_d.csv,165,0,law_d_disp,fig_law.py,fig_law.py
+Fig1,e,Fig1/Fig1_e.csv,134,0,law_e_err,fig_law.py,fig_law.py
+Fig1,f,Fig1/Fig1_f.csv,332,0,law_f_roll,fig_law.py,fig_law.py
+Fig2,a,Fig2/Fig2_a.csv,59,0,f2_a_onestep,fig2.py fig_xfer.py,fig_xfer.py
+Fig2,b,Fig2/Fig2_b.csv,260,0,f2_b_rollout,fig2.py fig_xfer.py,fig_xfer.py
+Fig2,c,Fig2/Fig2_c.csv,184,0,f2_c_resolution,fig2.py fig_xfer.py,fig_xfer.py
+Fig2,d,Fig2/Fig2_d.csv,184,0,f2_d_rollres,fig2.py fig_xfer.py,fig_xfer.py
+Fig2,e,Fig2/Fig2_e.csv,24,0,xfer_d_spectra,fig_xfer.py,fig_xfer.py
+Fig2,f,Fig2/Fig2_f.csv,16,0,xfer_e_equal,fig_xfer.py,fig_xfer.py
+Fig2,g,Fig2/Fig2_g.csv,21,0,xfer_g_dye,fig_xfer.py,fig_xfer.py
+Fig2,h,Fig2/Fig2_h.csv,13,7,f2_h_images,fig2.py fig_xfer.py,fig_xfer.py
+Fig3,a,Fig3/Fig3_a.csv,1178,5,oc_a_map,fig_ocean.py fig_ocean6.py,fig_ocean6.py
+Fig3,b,Fig3/Fig3_b.csv,292,0,oc_b_lead,fig_ocean.py fig_ocean6.py,fig_ocean6.py
+Fig3,c,Fig3/Fig3_c.csv,75,0,oc_c_years,fig_ocean.py fig_ocean6.py,fig_ocean6.py
+Fig3,d,Fig3/Fig3_d.csv,10,7,oc_d_maps,fig_ocean.py fig_ocean6.py,fig_ocean6.py
+Fig3,e,Fig3/Fig3_e.csv,145,0,oc_e_drifter,fig_ocean.py fig_ocean6.py,fig_ocean6.py
+Fig3,f,Fig3/Fig3_f.csv,97,0,oc_f_eddy,fig_ocean.py fig_ocean6.py,fig_ocean6.py
+Fig4,a,Fig4/Fig4_a.csv,7,5,hist_a_t40,fig_hist.py,fig_hist.py
+Fig4,b,Fig4/Fig4_b.csv,7,5,hist_b_t50,fig_hist.py,fig_hist.py
+Fig4,c,Fig4/Fig4_c.csv,178,0,hist_c_truth,fig_hist.py,fig_hist.py
+Fig4,d,Fig4/Fig4_d.csv,137,0,hist_d_time4,fig_hist.py,fig_hist.py
+Fig4,e,Fig4/Fig4_e.csv,91,0,hist_e_dims,fig_hist.py,fig_hist.py
+Fig4,f,Fig4/Fig4_f.csv,29,0,hist_f_scatter,fig_hist.py,fig_hist.py
+Fig5,a,Fig5/Fig5_a.csv,75,4,f1_d_train,fig1.py fig_hold.py,fig_hold.py
+Fig5,b,Fig5/Fig5_b.csv,180,0,hold_b_mix,fig_hold.py,fig_hold.py
+Fig5,c,Fig5/Fig5_c.csv,187,0,hold_c_front,fig_hold.py,fig_hold.py
+Fig5,d,Fig5/Fig5_d.csv,24,0,f3_g_time,fig3.py fig_hold.py,fig_hold.py
+Fig5,e,Fig5/Fig5_e.csv,28,0,phase_e_resol,fig_hold.py fig_phase.py,fig_hold.py
+Fig5,f,Fig5/Fig5_f.csv,27,0,phase_f_storage,fig_hold.py fig_phase.py,fig_hold.py
+Fig5,g,Fig5/Fig5_g.csv,20,0,phase_g_cost,fig_hold.py fig_phase.py,fig_hold.py
+Extended Data Fig1,a,Extended_Data_Fig1/Extended_Data_Fig1_a.csv,2,2,f5_a_fields,fig6.py,fig6.py
+Extended Data Fig1,b,Extended_Data_Fig1/Extended_Data_Fig1_b.csv,27,0,f5_b_objects,fig6.py,fig6.py
+Extended Data Fig1,c,Extended_Data_Fig1/Extended_Data_Fig1_c.csv,26,0,f5_c_vorticity,fig6.py,fig6.py
+Extended Data Fig1,d,Extended_Data_Fig1/Extended_Data_Fig1_d.csv,16,0,f5_d_gates,fig6.py,fig6.py
+Extended Data Fig1,e,Extended_Data_Fig1/Extended_Data_Fig1_e.csv,24,0,f5_e_pareto,fig6.py,fig6.py
+Extended Data Fig1,f,Extended_Data_Fig1/Extended_Data_Fig1_f.csv,51,0,f5_f_ratio,fig6.py,fig6.py
+Extended Data Fig1,g,Extended_Data_Fig1/Extended_Data_Fig1_g.csv,24,0,f5_g_yield,fig6.py,fig6.py
+Extended Data Fig1,h,Extended_Data_Fig1/Extended_Data_Fig1_h.csv,96,0,f5_h_time,fig6.py,fig6.py
+Extended Data Fig1,i,Extended_Data_Fig1/Extended_Data_Fig1_i.csv,6,3,f5_i_product,fig6.py,fig6.py
+Extended Data Fig2,a,Extended_Data_Fig2/Extended_Data_Fig2_a.csv,74,0,b2d_a_baselines,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,b,Extended_Data_Fig2/Extended_Data_Fig2_b.csv,165,0,b2d_b_resolution,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,c,Extended_Data_Fig2/Extended_Data_Fig2_c.csv,35,0,b2d_c_memory,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,d,Extended_Data_Fig2/Extended_Data_Fig2_d.csv,144,0,b2d_d_closure32,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,e,Extended_Data_Fig2/Extended_Data_Fig2_e.csv,194,0,b2d_e_closure64,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,f,Extended_Data_Fig2/Extended_Data_Fig2_f.csv,59,0,b2d_f_forced_size,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,g,Extended_Data_Fig2/Extended_Data_Fig2_g.csv,76,0,b2d_g_grid,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,h,Extended_Data_Fig2/Extended_Data_Fig2_h.csv,67,0,b2d_h_stages,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,i,Extended_Data_Fig2/Extended_Data_Fig2_i.csv,41,0,b2d_i_variants,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,j,Extended_Data_Fig2/Extended_Data_Fig2_j.csv,29,0,b2d_j_area,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,k,Extended_Data_Fig2/Extended_Data_Fig2_k.csv,62,0,b2d_k_trainsize,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,l,Extended_Data_Fig2/Extended_Data_Fig2_l.csv,44,0,b2d_l_steplength,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,m,Extended_Data_Fig2/Extended_Data_Fig2_m.csv,86,0,b2d_m_perflow,fig_b2d.py,fig_b2d.py
+Extended Data Fig2,n,Extended_Data_Fig2/Extended_Data_Fig2_n.csv,39,0,b2d_n_dye,fig_b2d.py,fig_b2d.py
+Extended Data Fig3,a,Extended_Data_Fig3/Extended_Data_Fig3_a.csv,137,0,rule_a_ratio,fig_rule.py,fig_rule.py
+Extended Data Fig3,b,Extended_Data_Fig3/Extended_Data_Fig3_b.csv,123,0,rule_b_alpha,fig_rule.py,fig_rule.py
+Extended Data Fig3,c,Extended_Data_Fig3/Extended_Data_Fig3_c.csv,32,0,rule_c_grid,fig_rule.py,fig_rule.py
+Extended Data Fig3,d,Extended_Data_Fig3/Extended_Data_Fig3_d.csv,111,0,rule_d_blind,fig_rule.py,fig_rule.py
+Extended Data Fig3,e,Extended_Data_Fig3/Extended_Data_Fig3_e.csv,88,0,rule_e_long,fig_rule.py,fig_rule.py
+Extended Data Fig3,f,Extended_Data_Fig3/Extended_Data_Fig3_f.csv,94,0,rule_f_stats,fig_rule.py,fig_rule.py
+Extended Data Fig3,g,Extended_Data_Fig3/Extended_Data_Fig3_g.csv,43,0,rule_g_box,fig_rule.py,fig_rule.py
+Extended Data Fig3,h,Extended_Data_Fig3/Extended_Data_Fig3_h.csv,143,0,f2_f_front,fig2.py fig_rule.py,fig_rule.py
+Extended Data Fig3,i,Extended_Data_Fig3/Extended_Data_Fig3_i.csv,309,0,f2_e_forced,fig2.py fig_rule.py,fig_rule.py
+Extended Data Fig3,j,Extended_Data_Fig3/Extended_Data_Fig3_j.csv,21,0,f2_g_time,fig2.py fig_rule.py,fig_rule.py
+Extended Data Fig3,k,Extended_Data_Fig3/Extended_Data_Fig3_k.csv,18,0,rule_k_equal,fig_rule.py,fig_rule.py
+Extended Data Fig3,l,Extended_Data_Fig3/Extended_Data_Fig3_l.csv,87,0,rule_l_curves,fig_rule.py,fig_rule.py
+Extended Data Fig4,a,Extended_Data_Fig4/Extended_Data_Fig4_a.csv,2,2,histed_a_zoom,fig_histed.py,fig_histed.py
+Extended Data Fig4,b,Extended_Data_Fig4/Extended_Data_Fig4_b.csv,30,0,histed_b_rank4,fig_histed.py,fig_histed.py
+Extended Data Fig4,c,Extended_Data_Fig4/Extended_Data_Fig4_c.csv,20,0,histed_c_rank6,fig_histed.py,fig_histed.py
+Extended Data Fig4,d,Extended_Data_Fig4/Extended_Data_Fig4_d.csv,18,0,histed_d_bars40,fig_histed.py,fig_histed.py
+Extended Data Fig4,e,Extended_Data_Fig4/Extended_Data_Fig4_e.csv,18,0,histed_e_bars50,fig_histed.py,fig_histed.py
+Extended Data Fig4,f,Extended_Data_Fig4/Extended_Data_Fig4_f.csv,20,0,histed_f_modes,fig_histed.py,fig_histed.py
+Extended Data Fig4,g,Extended_Data_Fig4/Extended_Data_Fig4_g.csv,48,0,histed_g_dist,fig_histed.py,fig_histed.py
+Extended Data Fig4,h,Extended_Data_Fig4/Extended_Data_Fig4_h.csv,96,0,histed_h_law,fig_histed.py,fig_histed.py
+Extended Data Fig4,i,Extended_Data_Fig4/Extended_Data_Fig4_i.csv,24,0,histed_i_check,fig_histed.py,fig_histed.py
+Extended Data Fig4,j,Extended_Data_Fig4/Extended_Data_Fig4_j.csv,54,0,histed_j_equiv,fig_histed.py,fig_histed.py
+Extended Data Fig4,k,Extended_Data_Fig4/Extended_Data_Fig4_k.csv,74,0,histed_k_ref,fig_histed.py,fig_histed.py
+Extended Data Fig5,a,Extended_Data_Fig5/Extended_Data_Fig5_a.csv,79,0,kl_a_field,fig_klearn.py,fig_klearn.py
+Extended Data Fig5,b,Extended_Data_Fig5/Extended_Data_Fig5_b.csv,79,0,kl_b_ood,fig_klearn.py,fig_klearn.py
+Extended Data Fig5,c,Extended_Data_Fig5/Extended_Data_Fig5_c.csv,33,0,kl_c_amp,fig_klearn.py,fig_klearn.py
+Extended Data Fig5,d,Extended_Data_Fig5/Extended_Data_Fig5_d.csv,20,0,kl_d_data,fig_klearn.py,fig_klearn.py
+Extended Data Fig5,e,Extended_Data_Fig5/Extended_Data_Fig5_e.csv,487,0,kl_e_energy,fig_klearn.py,fig_klearn.py
+Extended Data Fig5,f,Extended_Data_Fig5/Extended_Data_Fig5_f.csv,67,0,kl_f_rollout,fig_klearn.py,fig_klearn.py
+Extended Data Fig5,g,Extended_Data_Fig5/Extended_Data_Fig5_g.csv,33,0,kl_g_tt,fig_klearn.py,fig_klearn.py
+Extended Data Fig5,h,Extended_Data_Fig5/Extended_Data_Fig5_h.csv,19,0,kl_h_wall,fig_klearn.py,fig_klearn.py
+Extended Data Fig6,a,Extended_Data_Fig6/Extended_Data_Fig6_a.csv,9170,3,f1_c_step,fig1.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,b,Extended_Data_Fig6/Extended_Data_Fig6_b.csv,3,3,f3_b_fields,fig3.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,c,Extended_Data_Fig6/Extended_Data_Fig6_c.csv,17,0,hold_e_control,fig_ed_v3.py fig_hold.py,fig_ed10.py
+Extended Data Fig6,d,Extended_Data_Fig6/Extended_Data_Fig6_d.csv,58,0,f1_e_bonds,fig1.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,e,Extended_Data_Fig6/Extended_Data_Fig6_e.csv,74,0,f1_f_memory,fig1.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,f,Extended_Data_Fig6/Extended_Data_Fig6_f.csv,16,0,f1_g_reads,fig1.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,g,Extended_Data_Fig6/Extended_Data_Fig6_g.csv,32,0,f3_e_selfconv,fig3.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,h,Extended_Data_Fig6/Extended_Data_Fig6_h.csv,26,0,f3_f_memory,fig3.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,i,Extended_Data_Fig6/Extended_Data_Fig6_i.csv,336,0,hold_x_var,fig_ed_v3.py fig_hold.py,fig_ed10.py
+Extended Data Fig6,j,Extended_Data_Fig6/Extended_Data_Fig6_j.csv,98,0,hold_y_ratio,fig_ed_v3.py fig_hold.py,fig_ed10.py
+Extended Data Fig6,k,Extended_Data_Fig6/Extended_Data_Fig6_k.csv,40,0,f3_d_front,fig3.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig6,l,Extended_Data_Fig6/Extended_Data_Fig6_l.csv,7,5,f3_h_zoom,fig3.py fig_ed_v3.py,fig_ed10.py
+Extended Data Fig7,a,Extended_Data_Fig7/Extended_Data_Fig7_a.csv,24,7,f4p_a_slices,fig4p.py fig_ed_v3.py fig_phase.py,fig_ed5.py
+Extended Data Fig7,b,Extended_Data_Fig7/Extended_Data_Fig7_b.csv,1515,0,f4p_b_energy,fig4p.py fig_ed_v3.py,fig_ed5.py
+Extended Data Fig7,c,Extended_Data_Fig7/Extended_Data_Fig7_c.csv,46,0,f4p_c_error,fig4p.py fig_ed_v3.py,fig_ed5.py
+Extended Data Fig7,d,Extended_Data_Fig7/Extended_Data_Fig7_d.csv,36,0,f4p_d_need,fig4p.py fig_ed_v3.py,fig_ed5.py
+Extended Data Fig7,e,Extended_Data_Fig7/Extended_Data_Fig7_e.csv,92,0,f4p_e_bond,fig4p.py fig_ed_v3.py,fig_ed5.py
+Extended Data Fig7,f,Extended_Data_Fig7/Extended_Data_Fig7_f.csv,1265,0,f4p_f_storage,fig4p.py fig_ed_v3.py,fig_ed5.py
+Extended Data Fig7,g,Extended_Data_Fig7/Extended_Data_Fig7_g.csv,33,0,f4p_g_memory,fig4p.py fig_ed_v3.py,fig_ed5.py
+Extended Data Fig7,h,Extended_Data_Fig7/Extended_Data_Fig7_h.csv,31,0,f4p_h_time,fig4p.py fig_ed_v3.py,fig_ed5.py
+Extended Data Fig8,a,Extended_Data_Fig8/Extended_Data_Fig8_a.csv,14,4,knd_a_landau,fig_ed_v3.py fig_knd.py fig_phase.py,fig_ed6.py
+Extended Data Fig8,b,Extended_Data_Fig8/Extended_Data_Fig8_b.csv,13,4,knd_b_twostream,fig_ed_v3.py fig_knd.py fig_phase.py,fig_ed6.py
+Extended Data Fig8,c,Extended_Data_Fig8/Extended_Data_Fig8_c.csv,818,0,knd_d_twostream,fig_ed_v3.py fig_knd.py,fig_ed6.py
+Extended Data Fig8,d,Extended_Data_Fig8/Extended_Data_Fig8_d.csv,29,0,knd_e_rate,fig_ed_v3.py fig_knd.py,fig_ed6.py
+Extended Data Fig8,e,Extended_Data_Fig8/Extended_Data_Fig8_e.csv,57,0,knd_f_need,fig_ed_v3.py fig_knd.py,fig_ed6.py
+Extended Data Fig8,f,Extended_Data_Fig8/Extended_Data_Fig8_f.csv,34,0,knd_g_bond,fig_ed_v3.py fig_knd.py,fig_ed6.py
+Extended Data Fig8,g,Extended_Data_Fig8/Extended_Data_Fig8_g.csv,26,0,knd_h_storage,fig_ed_v3.py fig_knd.py,fig_ed6.py
+Extended Data Fig8,h,Extended_Data_Fig8/Extended_Data_Fig8_h.csv,28,0,knd_i_time,fig_ed_v3.py fig_knd.py,fig_ed6.py
+Extended Data Fig8,i,Extended_Data_Fig8/Extended_Data_Fig8_i.csv,28,0,knd_j_resol,fig_ed_v3.py fig_knd.py,fig_ed6.py
+Extended Data Fig9,a,Extended_Data_Fig9/Extended_Data_Fig9_a.csv,2019,0,dlra_a_energy4,fig_dlra.py,fig_dlra.py
+Extended Data Fig9,b,Extended_Data_Fig9/Extended_Data_Fig9_b.csv,20,0,dlra_b_rank,fig_dlra.py,fig_dlra.py
+Extended Data Fig9,c,Extended_Data_Fig9/Extended_Data_Fig9_c.csv,3014,0,dlra_c_long4,fig_dlra.py,fig_dlra.py
+Extended Data Fig9,d,Extended_Data_Fig9/Extended_Data_Fig9_d.csv,3,3,dlra_d_slices,fig_dlra.py,fig_dlra.py
+Extended Data Fig9,e,Extended_Data_Fig9/Extended_Data_Fig9_e.csv,1966,0,dlra_e_energy6,fig_dlra.py,fig_dlra.py
+Extended Data Fig9,f,Extended_Data_Fig9/Extended_Data_Fig9_f.csv,2015,0,dlra_f_long6,fig_dlra.py,fig_dlra.py
+Extended Data Fig9,g,Extended_Data_Fig9/Extended_Data_Fig9_g.csv,1263,0,dlra_g_landau,fig_dlra.py,fig_dlra.py
+Extended Data Fig9,h,Extended_Data_Fig9/Extended_Data_Fig9_h.csv,18,0,dlra_h_cost,fig_dlra.py,fig_dlra.py
+Extended Data Fig10,a,Extended_Data_Fig10/Extended_Data_Fig10_a.csv,8268,0,long_a_energy,fig_long.py,fig_long.py
+Extended Data Fig10,b,Extended_Data_Fig10/Extended_Data_Fig10_b.csv,1512,0,long_c_energy6,fig_long.py,fig_long.py
+Extended Data Fig10,c,Extended_Data_Fig10/Extended_Data_Fig10_c.csv,15,13,long_b_slices,fig_long.py,fig_long.py

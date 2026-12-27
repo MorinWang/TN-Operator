@@ -1,0 +1,13 @@
+i,args.models
+0,coarse32e
+1,coarse64e
+2,coarse128e
+3,hybemix_Nc64_aug_s0
+4,hybemix_Nc64_aug_s1
+5,hybemix_Nc64_aug_s2
+6,mixRe_Nc64_aug_s0
+7,mixRe_Nc64_aug_s1
+8,mixRe_Nc64_aug_s2
+9,hybe_Nc64_s0
+10,hybe_Nc64_s1
+11,hybe_Nc64_s2

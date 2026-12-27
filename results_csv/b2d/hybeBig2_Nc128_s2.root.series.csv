@@ -1,0 +1,9 @@
+i,args.train
+0,/root/tnop/data/decay/N256_train
+1,/root/tnop/data/decay/N256_train2
+2,/root/tnop/data/decay/N512_train
+3,/root/tnop/data/decay/N512_train2
+4,/root/tnop/data/decay/N1024_train
+5,/root/tnop/data/decay/N1024_train2
+6,/root/tnop/data/decay/N1024_train3
+7,/root/tnop/data/decay/N2048_train

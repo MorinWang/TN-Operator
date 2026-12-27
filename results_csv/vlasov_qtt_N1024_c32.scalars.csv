@@ -1,0 +1,14 @@
+key,value
+args.N,1024
+args.state,qtt
+args.rank,48
+args.chi,32
+args.eps,0.005
+args.steps,120
+args.dt,0.2
+args.tag,qtt_N1024_c32
+args.Kc,8
+args.ref,
+args.save_every,20
+N,1024
+grid_points,1099511627776.0

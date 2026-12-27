@@ -1,0 +1,15 @@
+key,value
+args.N,16384
+args.tag,one_N16384
+args.ckpt,lagA
+args.seed,2000
+args.Ncs[0],16
+args.Ncs[1],32
+args.Ncs[2],64
+args.Ncs[3],128
+args.at[0],4
+args.at[1],8
+args.at[2],12
+args.out,/root/tnop/results/e2e
+N,16384
+kappa,1.217874795875266e-07

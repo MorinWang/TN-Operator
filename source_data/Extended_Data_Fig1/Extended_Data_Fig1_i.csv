@@ -1,0 +1,7 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Product on the grid,image,Extended_Data_Fig1_i_image1.csv,,,-0.5,-0.5,615.0,615.0
+1,"Tensor train, bond 192",image,Extended_Data_Fig1_i_image2.csv,,,-0.5,-0.5,615.0,615.0
+2,,ytick,−0.08,,Product,1.0,-0.0843444824218788,,
+2,,ytick,0,,Product,1.0,0.0,,
+2,,ytick,0.25,,Product,1.0,0.25303344726563637,,
+2,,image,Extended_Data_Fig1_i_image3.csv,,Product,0,-0.0843444824218788,1,0.3373779296875152

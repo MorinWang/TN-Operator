@@ -1,0 +1,10 @@
+/root/tnop/venv/bin/python b2d_train.py --name fnoS_s0 --model fno --width 32 --modes 24 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoS_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoS_lr3e-4_s0 --model fno --width 32 --modes 24 --lr 3e-4 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoS_lr3e-4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_pick_lr.py fnoS "--model fno --width 32 --modes 24" B --also fnoSmix "--model fno --width 32 --modes 24 --mixres 128 256 512 --max_pix 2100000" C 5 --also fnoSaug "--model fno --width 32 --modes 24 --aug_shift" C 3 >> ../logs/b2d/pick_lr.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name unet_s0 --model unet --chunks 2 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/unet_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name unet_lr3e-4_s0 --model unet --chunks 2 --lr 3e-4 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/unet_lr3e-4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_pick_lr.py unet "--model unet --chunks 2" B >> ../logs/b2d/pick_lr.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoS_s1 --model fno --width 32 --modes 24 --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoS_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoS_s2 --model fno --width 32 --modes 24 --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoS_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoS_s3 --model fno --width 32 --modes 24 --seed 3 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoS_s3.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoS_s4 --model fno --width 32 --modes 24 --seed 4 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoS_s4.out 2>&1

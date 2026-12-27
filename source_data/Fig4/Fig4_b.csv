@@ -1,0 +1,8 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,,image,Fig4_b_image1.csv,,,0,-7.0,31.41592653589793,14.0
+1,,image,Fig4_b_image2.csv,,,0,-7.0,31.41592653589793,14.0
+2,,image,Fig4_b_image3.csv,,,0,-7.0,31.41592653589793,14.0
+3,,image,Fig4_b_image4.csv,,,0,-7.0,31.41592653589793,14.0
+4,,ytick,0,,Distribution,1.0,0.0,,
+4,,ytick,0.2,,Distribution,1.0,0.19967243075370789,,
+4,,image,Fig4_b_image5.csv,,Distribution,0,0,1,0.19967243075370789

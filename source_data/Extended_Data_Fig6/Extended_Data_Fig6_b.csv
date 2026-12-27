@@ -1,0 +1,4 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Grid,image,Extended_Data_Fig6_b_image1.csv,,,-0.5,-0.5,600.0,600.0
+1,Least-squares form,image,Extended_Data_Fig6_b_image2.csv,,,-0.5,-0.5,600.0,600.0
+2,Standard form,image,Extended_Data_Fig6_b_image3.csv,,,-0.5,-0.5,600.0,600.0

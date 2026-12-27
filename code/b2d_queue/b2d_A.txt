@@ -1,0 +1,68 @@
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_s0 --model lag --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_s1 --model lag --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_s2 --model lag --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_s3 --model lag --seed 3 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_s3.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_s4 --model lag --seed 4 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_s4.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup64_s0 --model fnoup --Nc 64 --width 64 --modes 32 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup64_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup64_s1 --model fnoup --Nc 64 --width 64 --modes 32 --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup64_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup64_s2 --model fnoup --Nc 64 --width 64 --modes 32 --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup64_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup64_s3 --model fnoup --Nc 64 --width 64 --modes 32 --seed 3 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup64_s3.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup64_s4 --model fnoup --Nc 64 --width 64 --modes 32 --seed 4 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup64_s4.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup128_s0 --model fnoup --Nc 128 --width 64 --modes 32 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup128_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup128_s1 --model fnoup --Nc 128 --width 64 --modes 32 --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup128_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup128_s2 --model fnoup --Nc 128 --width 64 --modes 32 --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup128_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup128_s3 --model fnoup --Nc 128 --width 64 --modes 32 --seed 3 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup128_s3.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoup128_s4 --model fnoup --Nc 128 --width 64 --modes 32 --seed 4 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoup128_s4.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc32_K4_s0 --model lag --Nc 32 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc32_K4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc128_K4_s0 --model lag --Nc 128 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc128_K4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K1_s0 --model lag --K 1 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K1_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K2_s0 --model lag --K 2 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K2_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K8_s0 --model lag --K 8 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K8_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_lie_s0 --model lag --split lie --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_lie_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_vel_s0 --model lag --head vel --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_vel_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_disp_s0 --model lag --head disp --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_disp_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_n12_s0 --model lag --ntrain 12 --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_n12_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_n24_s0 --model lag --ntrain 24 --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_n24_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_n48_s0 --model lag --ntrain 48 --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_n48_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_n96_s0 --model lag --ntrain 96 --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_n96_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_st1_s0 --model lag --stride 1 --allpairs --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_st1_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_st2_s0 --model lag --stride 2 --allpairs --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_st2_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_st4_s0 --model lag --stride 4 --allpairs --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_st4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_st8_s0 --model lag --stride 8 --allpairs --steps 5760 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_st8_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc16_K4_s0 --model lag --Nc 16 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc16_K4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixRe_Nc32_aug_s1 --model lag --Nc 32 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 1 > ../logs/b2d/mixRe_Nc32_aug_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybemix_Nc32_aug_s1 --model hyb --eddy --K 8 --Nc 32 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 1 > ../logs/b2d/hybemix_Nc32_aug_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixRe_Nc64_aug_s1 --model lag --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 1 > ../logs/b2d/mixRe_Nc64_aug_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybemix_Nc64_aug_s1 --model hyb --eddy --K 8 --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 1 > ../logs/b2d/hybemix_Nc64_aug_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi512_Nc32_aug_s2 --model lag --Nc 32 --train /root/tnop/data/decay/N512_train --aug_shift --seed 2 > ../logs/b2d/hi512_Nc32_aug_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe512_Nc32_aug_s2 --model hyb --eddy --K 8 --Nc 32 --train /root/tnop/data/decay/N512_train --aug_shift --seed 2 > ../logs/b2d/hybe512_Nc32_aug_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixRe_Nc32_aug_s2 --model lag --Nc 32 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 2 > ../logs/b2d/mixRe_Nc32_aug_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybemix_Nc32_aug_s2 --model hyb --eddy --K 8 --Nc 32 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 2 > ../logs/b2d/hybemix_Nc32_aug_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixRe_Nc64_aug_s2 --model lag --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 2 > ../logs/b2d/mixRe_Nc64_aug_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybemix_Nc64_aug_s2 --model hyb --eddy --K 8 --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --aug_shift --seed 2 > ../logs/b2d/hybemix_Nc64_aug_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi1024_Nc16_s0 --model lag --Nc 16 --train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 0 > ../logs/b2d/hi1024_Nc16_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixRe_Nc16_s0 --model lag --Nc 16 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 0 > ../logs/b2d/mixRe_Nc16_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybemix_Nc16_s0 --model hyb --eddy --K 8 --Nc 16 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 0 > ../logs/b2d/hybemix_Nc16_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi512_Nc16_s1 --model lag --Nc 16 --train /root/tnop/data/decay/N512_train --seed 1 > ../logs/b2d/hi512_Nc16_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi1024_Nc16_s1 --model lag --Nc 16 --train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 1 > ../logs/b2d/hi1024_Nc16_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixRe_Nc16_s1 --model lag --Nc 16 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 1 > ../logs/b2d/mixRe_Nc16_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybemix_Nc16_s1 --model hyb --eddy --K 8 --Nc 16 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 1 > ../logs/b2d/hybemix_Nc16_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi512_Nc16_s2 --model lag --Nc 16 --train /root/tnop/data/decay/N512_train --seed 2 > ../logs/b2d/hi512_Nc16_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi1024_Nc16_s2 --model lag --Nc 16 --train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 2 > ../logs/b2d/hi1024_Nc16_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixRe_Nc16_s2 --model lag --Nc 16 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 2 > ../logs/b2d/mixRe_Nc16_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybemix_Nc16_s2 --model hyb --eddy --K 8 --Nc 16 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 2 > ../logs/b2d/hybemix_Nc16_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hyb_Nc32_s0 --model hyb --K 8 --Nc 32 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hyb_Nc32_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe_Nc32_s0 --model hyb --eddy --K 8 --Nc 32 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hybe_Nc32_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybmix_Nc32_s0 --model hyb --K 8 --Nc 32 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 0 > ../logs/b2d/hybmix_Nc32_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hyb_Nc64_s0 --model hyb --K 8 --Nc 64 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hyb_Nc64_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe_Nc64_s0 --model hyb --eddy --K 8 --Nc 64 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hybe_Nc64_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybmix_Nc64_s0 --model hyb --K 8 --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N512_train /root/tnop/data/decay/N1024_train --gpu_data_GB 1 --seed 0 > ../logs/b2d/hybmix_Nc64_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi512_Nc32_u4_s0 --model lag --Nc 32 --train /root/tnop/data/decay/N512_train --unroll 4 --seed 0 > ../logs/b2d/hi512_Nc32_u4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi512_Nc32_u4_s1 --model lag --Nc 32 --train /root/tnop/data/decay/N512_train --unroll 4 --seed 1 > ../logs/b2d/hi512_Nc32_u4_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hi512_Nc32_u4_s2 --model lag --Nc 32 --train /root/tnop/data/decay/N512_train --unroll 4 --seed 2 > ../logs/b2d/hi512_Nc32_u4_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hyb512_Nc32_s1 --model hyb --K 8 --Nc 32 --train /root/tnop/data/decay/N512_train --seed 1 > ../logs/b2d/hyb512_Nc32_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe_Nc32_s1 --model hyb --eddy --K 8 --Nc 32 --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hybe_Nc32_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe_Nc64_s1 --model hyb --eddy --K 8 --Nc 64 --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hybe_Nc64_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hyb512_Nc32_s2 --model hyb --K 8 --Nc 32 --train /root/tnop/data/decay/N512_train --seed 2 > ../logs/b2d/hyb512_Nc32_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe_Nc32_s2 --model hyb --eddy --K 8 --Nc 32 --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hybe_Nc32_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe_Nc64_s2 --model hyb --eddy --K 8 --Nc 64 --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/hybe_Nc64_s2.out 2>&1

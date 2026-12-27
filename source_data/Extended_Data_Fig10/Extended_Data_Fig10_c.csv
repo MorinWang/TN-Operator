@@ -1,0 +1,16 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"Grid, Fourier, 256 per axis",image,Extended_Data_Fig10_c_image1.csv,,,-0.5,-0.5,256.0,256.0
+1,,image,Extended_Data_Fig10_c_image2.csv,,,-0.5,-0.5,256.0,256.0
+2,,image,Extended_Data_Fig10_c_image3.csv,,,-0.5,-0.5,256.0,256.0
+3,"Tensor train, cubic, 128 per axis, bond 128",image,Extended_Data_Fig10_c_image4.csv,,,-0.5,-0.5,128.0,128.0
+4,,image,Extended_Data_Fig10_c_image5.csv,,,-0.5,-0.5,128.0,128.0
+5,,image,Extended_Data_Fig10_c_image6.csv,,,-0.5,-0.5,128.0,128.0
+6,"Tensor train, 1,024 per axis, bond 64",image,Extended_Data_Fig10_c_image7.csv,,,-0.5,-0.5,512.0,512.0
+7,,image,Extended_Data_Fig10_c_image8.csv,,,-0.5,-0.5,512.0,512.0
+8,,image,Extended_Data_Fig10_c_image9.csv,,,-0.5,-0.5,512.0,512.0
+9,"Tensor train, 1,024 per axis, bond 256",image,Extended_Data_Fig10_c_image10.csv,,,-0.5,-0.5,512.0,512.0
+10,,image,Extended_Data_Fig10_c_image11.csv,,,-0.5,-0.5,512.0,512.0
+11,,image,Extended_Data_Fig10_c_image12.csv,,,-0.5,-0.5,512.0,512.0
+12,,ytick,0,,"$f$ in the ($x_1$, $v_1$) plane",1.0,0.0,,
+12,,ytick,max,,"$f$ in the ($x_1$, $v_1$) plane",1.0,0.08695843070745468,,
+12,,image,Extended_Data_Fig10_c_image13.csv,,"$f$ in the ($x_1$, $v_1$) plane",0,0,1,0.08695843070745468

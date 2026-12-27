@@ -1,0 +1,14 @@
+key,value
+args.N,64
+args.state,qtt
+args.rank,64
+args.chi,48
+args.steps,120
+args.dt,0.2
+args.tag,qtt_N64_c48
+args.Kc,8
+args.ref,dense_N64
+args.save_every,20
+N,64
+grid_points,16777216.0
+evals_per_step,328448

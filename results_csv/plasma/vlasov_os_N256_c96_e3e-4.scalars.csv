@@ -1,0 +1,16 @@
+key,value
+args.N,256
+args.state,qtt
+args.rank,96
+args.chi,96
+args.eps,0.0003
+args.renorm,1
+args.steps,120
+args.dt,0.2
+args.tag,os_N256_c96_e3e-4
+args.Kc,8
+args.ref,
+args.save_every,20
+N,256
+grid_points,4294967296.0
+evals_per_step,2346240

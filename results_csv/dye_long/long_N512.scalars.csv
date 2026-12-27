@@ -1,0 +1,11 @@
+key,value
+args.N,512
+args.tag,long_N512
+args.seed,2000
+args.data,/root/tnop/data/decay/N256_long
+args.steps,80
+args.out,/root/tnop/results/dye_long
+args.every,4
+N,512
+kappa,0.00012471037909762725
+Sc,4.009289392092891

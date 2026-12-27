@@ -1,0 +1,5 @@
+key,value
+N256_test.N,256
+N256_test.nu,0.001
+N256_test.dt,0.2
+N256_test.ntraj,8

@@ -1,0 +1,17 @@
+key,value
+sd_sla,0.15684782307069797
+sd_uv,0.1941086268307926
+splits.train[0],2012-01-01
+splits.train[1],2022-12-31
+splits.val[0],2023-01-01
+splits.val[1],2023-12-31
+splits.test[0],2024-01-01
+splits.test[1],2026-12-31
+eval_box[0],16
+eval_box[1],96
+eval_box[2],24
+eval_box[3],168
+leads[0],3
+leads[1],7
+leads[2],14
+nsub,8

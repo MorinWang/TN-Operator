@@ -1,0 +1,72 @@
+../venv/bin/python vlasov4d.py --N 64 --state dense --steps 120 --save_every 20 --tag dense_N64 > ../logs/vlasov_dense_N64.out 2>&1
+../venv/bin/python vlasov4d.py --N 64 --state qtt --rank 64 --chi 64 --eps 1e-3 --steps 120 --save_every 20 --ref dense_N64 --tag os_N64_c64_e1e-3 > ../logs/vlasov_os_N64_c64_e1e-3.out 2>&1
+../venv/bin/python vlasov4d.py --N 64 --state qtt --rank 96 --chi 96 --eps 3e-4 --steps 120 --save_every 20 --ref dense_N64 --tag os_N64_c96_e3e-4 > ../logs/vlasov_os_N64_c96_e3e-4.out 2>&1
+../venv/bin/python vlasov4d.py --N 64 --state qtt --rank 128 --chi 128 --eps 1e-4 --steps 120 --save_every 20 --ref dense_N64 --tag os_N64_c128_e1e-4 > ../logs/vlasov_os_N64_c128_e1e-4.out 2>&1
+../venv/bin/python vlasov4d.py --N 128 --state dense --steps 120 --save_every 20 --tag dense_N128 > ../logs/vlasov_dense_N128.out 2>&1
+../venv/bin/python vlasov4d.py --N 128 --state qtt --rank 96 --chi 96 --eps 3e-4 --steps 120 --save_every 20 --ref dense_N128 --tag os_N128_c96_e3e-4 > ../logs/vlasov_os_N128_c96_e3e-4.out 2>&1
+../venv/bin/python vlasov4d.py --N 256 --state qtt --rank 96 --chi 96 --eps 3e-4 --steps 120 --save_every 20 --tag os_N256_c96_e3e-4 > ../logs/vlasov_os_N256_c96_e3e-4.out 2>&1
+../venv/bin/python vlasov4d.py --N 1024 --state qtt --rank 96 --chi 96 --eps 3e-4 --steps 120 --save_every 20 --tag os_N1024_c96_e3e-4 > ../logs/vlasov_os_N1024_c96_e3e-4.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --ckpt lagA --state dense --tag t_dense_N1024 > ../logs/t_dense_N1024.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --ckpt lagA --state dense --tag t_dense_N2048 > ../logs/t_dense_N2048.out 2>&1
+../venv/bin/python mixing.py --N 1024 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag t_os_N1024_c256 > ../logs/t_os_N1024_c256.out 2>&1
+../venv/bin/python mixing.py --N 2048 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag t_os_N2048_c256 > ../logs/t_os_N2048_c256.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag t_os_N4096_c256 > ../logs/t_os_N4096_c256.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state qtt --rank 64 --chi 64 --tag t_os_N4096_c64 > ../logs/t_os_N4096_c64.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state qtt --rank 128 --chi 128 --tag t_os_N4096_c128 > ../logs/t_os_N4096_c128.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 512 --chi 512 --tag os_N65536_c512 > ../logs/mix_os_N65536_c512.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c512 4 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c512 8 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c512 16 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python mixing.py --N 16384 --maps lag --ckpt lagA --state qtt --rank 512 --chi 512 --tag os_N16384_c512 > ../logs/mix_os_N16384_c512.out 2>&1
+../venv/bin/python compare_big.py 16384 os_N16384_c512 > ../logs/compare_big_c512.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 768 --chi 768 --tag os_N65536_c768 > ../logs/mix_os_N65536_c768.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c768 8 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c768 16 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256 os_N65536_c384 os_N65536_c512 os_N65536_c768 > ../logs/selfconv_65536.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256 os_N65536_c384 os_N65536_c512 > ../logs/selfconv_65536b.out 2>&1
+../venv/bin/python mixing.py --N 16384 --maps lag --ckpt lagA --state qtt --rank 768 --chi 768 --tag os_N16384_c768 > ../logs/mix_os_N16384_c768.out 2>&1
+../venv/bin/python compare_big.py 16384 os_N16384_c768 > ../logs/compare_big_c768.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --seed 2001 --tag os_N65536_c256_f2001 > ../logs/mix_os_N65536_c256_f2001.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 384 --chi 384 --seed 2001 --tag os_N65536_c384_f2001 > ../logs/mix_os_N65536_c384_f2001.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256_f2001 os_N65536_c384_f2001 > ../logs/selfconv_65536_f2001.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --seed 2002 --tag os_N65536_c256_f2002 > ../logs/mix_os_N65536_c256_f2002.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 384 --chi 384 --seed 2002 --tag os_N65536_c384_f2002 > ../logs/mix_os_N65536_c384_f2002.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256_f2002 os_N65536_c384_f2002 > ../logs/selfconv_65536_f2002.out 2>&1
+../venv/bin/python mixing.py --N 262144 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag os_N262144_c256 > ../logs/mix_os_N262144_c256.out 2>&1
+../venv/bin/python mixing.py --N 262144 --maps lag --ckpt lagA --state qtt --rank 384 --chi 384 --tag os_N262144_c384 > ../logs/mix_os_N262144_c384.out 2>&1
+../venv/bin/python tt_selfconv.py 262144 os_N262144_c256 os_N262144_c384 > ../logs/selfconv_262144.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state dense --Da 1 --tag dense_N16384_Da1 > ../logs/react_dense_N16384_Da1.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --form a --rank 384 --chi 384 --Da 1 --tag osa384_N16384_Da1 > ../logs/react_osa384_N16384_Da1.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --form a --rank 512 --chi 512 --Da 1 --tag osa512_N16384_Da1 > ../logs/react_osa512_N16384_Da1.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state dense --Da 100 --tag dense_N16384_Da100 > ../logs/react_dense_N16384_Da100.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --form a --rank 384 --chi 384 --Da 100 --tag osa384_N16384_Da100 > ../logs/react_osa384_N16384_Da100.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --form a --rank 512 --chi 512 --Da 100 --tag osa512_N16384_Da100 > ../logs/react_osa512_N16384_Da100.out 2>&1
+../venv/bin/python mixing.py --maps lag --ckpt lagA --state qtt --N 65536 --rank 512 --chi 512 --seed 2001 --tag os_N65536_c512_f2001 > ../logs/mix_os_N65536_c512_f2001.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256_f2001 os_N65536_c384_f2001 os_N65536_c512_f2001 > ../logs/selfconv_65536_f2001b.out 2>&1
+../venv/bin/python mixing.py --maps lag --ckpt lagA --state qtt --N 65536 --rank 512 --chi 512 --seed 2002 --tag os_N65536_c512_f2002 > ../logs/mix_os_N65536_c512_f2002.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256_f2002 os_N65536_c384_f2002 os_N65536_c512_f2002 > ../logs/selfconv_65536_f2002b.out 2>&1
+../venv/bin/python mixing.py --maps lag --ckpt lagA --state qtt --N 262144 --rank 512 --chi 512 --tag os_N262144_c512 > ../logs/mix_os_N262144_c512.out 2>&1
+../venv/bin/python tt_selfconv.py 262144 os_N262144_c256 os_N262144_c384 os_N262144_c512 > ../logs/selfconv_262144b.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256_f2001 os_N65536_c384_f2001 os_N65536_c512_f2001 os_N65536_c768_f2001 > ../logs/selfconv_65536_f2001c.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c256_f2002 os_N65536_c384_f2002 os_N65536_c512_f2002 os_N65536_c768_f2002 > ../logs/selfconv_65536_f2002c.out 2>&1
+../venv/bin/python mixing.py --maps lag --ckpt lagA --state qtt --N 65536 --rank 1024 --chi 1024 --tag os_N65536_c1024 > ../logs/mix_os_N65536_c1024.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c512 os_N65536_c768 os_N65536_c1024 > ../logs/selfconv_65536_c1024.out 2>&1
+../venv/bin/python mixing.py --maps lag --ckpt lagA --state qtt --N 65536 --rank 1024 --chi 1024 --seed 2001 --tag os_N65536_c1024_f2001 > ../logs/mix_os_N65536_c1024_f2001.out 2>&1
+../venv/bin/python tt_selfconv.py 65536 os_N65536_c512_f2001 os_N65536_c768_f2001 os_N65536_c1024_f2001 > ../logs/selfconv_65536_f2001d.out 2>&1
+../venv/bin/python mixing.py --maps lag --ckpt lagA --state qtt --N 16384 --rank 256 --chi 256 --seed 2001 --tag os_N16384_c256_f2001 > ../logs/mix_os_N16384_c256_f2001.out 2>&1; ../venv/bin/python compare_big_s.py 16384 os_N16384_c256_f2001 lagA 2001 > ../logs/compare_big_c256_f2001.out 2>&1
+../venv/bin/python mixing.py --maps lag --ckpt lagA --state qtt --N 16384 --rank 512 --chi 512 --seed 2001 --tag os_N16384_c512_f2001 > ../logs/mix_os_N16384_c512_f2001.out 2>&1; ../venv/bin/python compare_big_s.py 16384 os_N16384_c512_f2001 lagA 2001 > ../logs/compare_big_c512_f2001.out 2>&1
+cd ../data_gen && ../venv/bin/python gen_decay.py --N 256 --ntraj 288 --B 48 --seed0 3000 --out /root/tnop/data/decay/N256_train2 --dt_save 0.25 --nframes 33 >> ../logs/gen_decay_train2.out 2>&1; touch /root/tnop/data/decay/N256_train2/DONE
+while [ ! -f /root/tnop/data/decay/N256_train2/DONE ]; do sleep 30; done; /root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_n192_s0 --model lag --ntrain 192 --steps 11520 --seed 0 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_n192_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name lag_Nc64_K4_n384_s0 --model lag --ntrain 384 --steps 23040 --seed 0 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/lag_Nc64_K4_n384_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_eval.py --tag decay --tests N256_test N512_test N1024_test N2048_test N4096_test --models lag_Nc64_K4_n192_s0 lag_Nc64_K4_n192_s1 lag_Nc64_K4_n192_s2 lag_Nc64_K4_n384_s0 lag_Nc64_K4_n384_s1 lag_Nc64_K4_n384_s2 >> /root/tnop/logs/b2d/eval_decay_n384.out 2>&1; /root/tnop/venv/bin/python b2d_table.py eval_decay --name table_decay > /root/tnop/logs/b2d/table_decay.txt 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybe_Nc64_n384_s0 --model hyb --eddy --K 8 --Nc 64 --ntrain 384 --steps 23040 --seed 0 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 --val /root/tnop/data/decay/N256_val > /root/tnop/logs/b2d/hybe_Nc64_n384_s0.out 2>&1
+cd ../data_gen && ../venv/bin/python gen_decay.py --N 512 --ntraj 128 --B 32 --seed0 5000 --out /root/tnop/data/decay/N512_train2 --dt_save 0.25 --nframes 33 >> ../logs/gen_decay_train2.out 2>&1; touch /root/tnop/data/decay/N512_train2/DONE
+while [ ! -f /root/tnop/data/decay/N512_train2/DONE ] || [ ! -f /root/tnop/data/decay/N1024_train2/DONE_a ] || [ ! -f /root/tnop/data/decay/N1024_train3/DONE ]; do sleep 30; done; /root/tnop/venv/bin/python b2d_train.py --name mixReBig_Nc64_s0 --model lag --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 /root/tnop/data/decay/N512_train /root/tnop/data/decay/N512_train2 /root/tnop/data/decay/N1024_train /root/tnop/data/decay/N1024_train2 /root/tnop/data/decay/N1024_train3 --gpu_data_GB 1 --seed 0 > /root/tnop/logs/b2d/mixReBig_Nc64_s0.out 2>&1
+cd ../data_gen && ../venv/bin/python gen_decay.py --N 2048 --ntraj 32 --B 4 --seed0 7000 --out /root/tnop/data/decay/N2048_train --dt_save 0.25 --nframes 33 >> ../logs/gen_decay_train2d.out 2>&1; touch /root/tnop/data/decay/N2048_train/DONE
+/root/tnop/venv/bin/python b2d_train.py --name hybeBig_Nc64_s0 --model hyb --eddy --K 8 --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 /root/tnop/data/decay/N512_train /root/tnop/data/decay/N512_train2 /root/tnop/data/decay/N1024_train /root/tnop/data/decay/N1024_train2 /root/tnop/data/decay/N1024_train3 --gpu_data_GB 1 --seed 0 > /root/tnop/logs/b2d/hybeBig_Nc64_s0.out 2>&1
+while [ ! -f /root/tnop/data/decay/N2048_train/DONE ]; do sleep 30; done; /root/tnop/venv/bin/python b2d_train.py --name mixReBig2_Nc64_s0 --model lag --Nc 64 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 /root/tnop/data/decay/N512_train /root/tnop/data/decay/N512_train2 /root/tnop/data/decay/N1024_train /root/tnop/data/decay/N1024_train2 /root/tnop/data/decay/N1024_train3 /root/tnop/data/decay/N2048_train --gpu_data_GB 1 --seed 0 > /root/tnop/logs/b2d/mixReBig2_Nc64_s0.out 2>&1
+while pgrep -f b2d_timing > /dev/null; do sleep 20; done; /root/tnop/venv/bin/python b2d_train.py --name mixReBig_Nc128_s0 --model lag --Nc 128 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 /root/tnop/data/decay/N512_train /root/tnop/data/decay/N512_train2 /root/tnop/data/decay/N1024_train /root/tnop/data/decay/N1024_train2 /root/tnop/data/decay/N1024_train3 --gpu_data_GB 1 --seed 0 > /root/tnop/logs/b2d/mixReBig_Nc128_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name mixReBig_Nc128_s0 --model lag --Nc 128 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 /root/tnop/data/decay/N512_train /root/tnop/data/decay/N512_train2 /root/tnop/data/decay/N1024_train /root/tnop/data/decay/N1024_train2 /root/tnop/data/decay/N1024_train3 --gpu_data_GB 1 --seed 0 > /root/tnop/logs/b2d/mixReBig_Nc128_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_timing.py --tag timing_graph --graph > /root/tnop/logs/b2d/timing_graph.out 2>&1; /root/tnop/venv/bin/python b2d_timing.py --tag timing_graph_big --graph --models hybeBig_Nc64_s0 mixReBig_Nc64_s0 > /root/tnop/logs/b2d/timing_graph_big.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybeBig_Nc128_s0 --model hyb --eddy --K 8 --Nc 128 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 /root/tnop/data/decay/N512_train /root/tnop/data/decay/N512_train2 /root/tnop/data/decay/N1024_train /root/tnop/data/decay/N1024_train2 /root/tnop/data/decay/N1024_train3 --gpu_data_GB 1 --seed 0 > /root/tnop/logs/b2d/hybeBig_Nc128_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name hybeBig2_Nc128_s0 --model hyb --eddy --K 8 --Nc 128 --train /root/tnop/data/decay/N256_train /root/tnop/data/decay/N256_train2 /root/tnop/data/decay/N512_train /root/tnop/data/decay/N512_train2 /root/tnop/data/decay/N1024_train /root/tnop/data/decay/N1024_train2 /root/tnop/data/decay/N1024_train3 /root/tnop/data/decay/N2048_train --gpu_data_GB 1 --seed 0 > /root/tnop/logs/b2d/hybeBig2_Nc128_s0.out 2>&1

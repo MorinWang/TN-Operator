@@ -1,0 +1,10 @@
+key,value
+args.N,16384
+args.tag,dyebase_N16384_f2001
+args.ckpt,lagA
+args.seed,2001
+args.steps,16
+args.out,/root/tnop/results/dye_base
+N,16384
+kappa,1.217874795875266e-07
+Sc,4105.512337503121

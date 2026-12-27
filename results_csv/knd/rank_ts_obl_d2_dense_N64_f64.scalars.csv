@@ -1,0 +1,6 @@
+key,value
+tag,ts_obl_d2_dense_N64_f64
+eps[0],0.01
+eps[1],0.001
+eps[2],0.0001
+eps[3],1e-05

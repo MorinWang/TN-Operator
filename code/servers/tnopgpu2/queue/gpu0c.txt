@@ -1,0 +1,10 @@
+../venv/bin/python mixing.py --N 16384 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag os_N16384_c256 > ../logs/mix_os_N16384_c256.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 512 --chi 512 --tag os_N65536_c512 > ../logs/mix_os_N65536_c512.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c512 4 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c512 8 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c512 16 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python mixing.py --N 16384 --maps lag --ckpt lagA --state qtt --rank 512 --chi 512 --tag os_N16384_c512 > ../logs/mix_os_N16384_c512.out 2>&1
+../venv/bin/python compare_big.py 16384 os_N16384_c512 > ../logs/compare_big_c512.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 768 --chi 768 --tag os_N65536_c768 > ../logs/mix_os_N65536_c768.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c768 8 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c768 16 6 >> ../logs/render_tt.out 2>&1

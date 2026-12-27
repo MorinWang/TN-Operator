@@ -1,0 +1,31 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Position and pointwise error,line,"Solver, 64²",,"Front shift
+($10^{-4}$ box)",1024.0,5.133228639183555,,
+0,Position and pointwise error,line,"Solver, 64²",,"Front shift
+($10^{-4}$ box)",4096.0,5.150766616474363,,
+0,Position and pointwise error,line,"Solver, 64²",,"Front shift
+($10^{-4}$ box)",16384.0,5.040439417176279,,
+0,Position and pointwise error,line,Flow-map operator,,"Front shift
+($10^{-4}$ box)",1024.0,7.0416368586068785,,
+0,Position and pointwise error,line,Flow-map operator,,"Front shift
+($10^{-4}$ box)",4096.0,6.436737691446968,,
+0,Position and pointwise error,line,Flow-map operator,,"Front shift
+($10^{-4}$ box)",16384.0,6.285626493401855,,
+0,Position and pointwise error,ytick,0,,"Front shift
+($10^{-4}$ box)",0.0,0.0,,
+0,Position and pointwise error,ytick,4,,"Front shift
+($10^{-4}$ box)",0.0,4.0,,
+0,Position and pointwise error,ytick,8,,"Front shift
+($10^{-4}$ box)",0.0,8.0,,
+1,,line,"Solver, 64²",Grid points per side of the dye,Difference (%),1024.0,7.5291939079761505,,
+1,,line,"Solver, 64²",Grid points per side of the dye,Difference (%),4096.0,14.63136225938797,,
+1,,line,"Solver, 64²",Grid points per side of the dye,Difference (%),16384.0,19.071753323078156,,
+1,,line,Flow-map operator,Grid points per side of the dye,Difference (%),1024.0,9.717829525470734,,
+1,,line,Flow-map operator,Grid points per side of the dye,Difference (%),4096.0,17.36760139465332,,
+1,,line,Flow-map operator,Grid points per side of the dye,Difference (%),16384.0,21.727116405963898,,
+1,,xtick,"1,024",Grid points per side of the dye,Difference (%),1024.0,0.0,,
+1,,xtick,"4,096",Grid points per side of the dye,Difference (%),4096.0,0.0,,
+1,,xtick,"16,384",Grid points per side of the dye,Difference (%),16384.0,0.0,,
+1,,ytick,0,Grid points per side of the dye,Difference (%),0.0,0.0,,
+1,,ytick,10,Grid points per side of the dye,Difference (%),0.0,10.0,,
+1,,ytick,20,Grid points per side of the dye,Difference (%),0.0,20.0,,

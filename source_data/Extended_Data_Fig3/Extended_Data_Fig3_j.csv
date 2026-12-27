@@ -1,0 +1,27 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"Cost of one step, 256 × 256",xtick,0.1,Time per step and field (ms),,0.1,0.0,,
+0,"Cost of one step, 256 × 256",xtick,1,Time per step and field (ms),,1.0,0.0,,
+0,"Cost of one step, 256 × 256",xtick,10,Time per step and field (ms),,10.0,0.0,,
+0,"Cost of one step, 256 × 256",ytick,Frozen flow,Time per step and field (ms),,0.0,0.0,,
+0,"Cost of one step, 256 × 256",ytick,"Grid operator,
+FNO",Time per step and field (ms),,0.0,1.0,,
+0,"Cost of one step, 256 × 256",ytick,"Flow-map
+operator, 64²",Time per step and field (ms),,0.0,2.0,,
+0,"Cost of one step, 256 × 256",ytick,"Solver, 64²
+12 steps",Time per step and field (ms),,0.0,3.0,,
+0,"Cost of one step, 256 × 256",ytick,"Solver, 64²
+32 steps",Time per step and field (ms),,0.0,4.0,,
+0,"Cost of one step, 256 × 256",ytick,"Corrected
+solver, 64²",Time per step and field (ms),,0.0,5.0,,
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,-0.36,0.2736210823059082,0.36
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,0.6400000000000001,0.4855990409851074,0.36
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,1.6400000000000001,0.45899152755737305,0.36
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,2.6399999999999997,2.476370334625244,0.36
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,3.6399999999999997,6.543779373168945,0.36
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,4.640000000000001,8.790314197540283,0.36
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,-2.7755575615628914e-17,0.08548498153686523,0.36000000000000004
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,0.9999999999999999,0.9112268686294556,0.36000000000000004
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,2.0,0.12719184160232544,0.36000000000000004
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,3.0,0.3598406910896301,0.36000000000000004
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,3.9999999999999996,1.0087311267852783,0.36000000000000004
+0,"Cost of one step, 256 × 256",bar,,Time per step and field (ms),,0,5.0,1.3428062200546265,0.36000000000000004

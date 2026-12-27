@@ -1,0 +1,1120 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,1.0,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.2,0.9746542613993507,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.4,0.9003621543769975,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.6000000000000001,0.7822357870954241,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.8,0.628397225547339,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.0,0.4494108743334274,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.2000000000000002,0.2575456981808523,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.4000000000000001,0.06591930488408475,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.6,0.11241578824570513,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.8,0.2653793568834815,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.0,0.38270032375275304,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.2,0.45662446010648583,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.4000000000000004,0.4824433559816932,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.6,0.4588077594944374,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.8000000000000003,0.38780367887104294,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.0,0.27478644338333147,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.2,0.12798504061845234,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.4000000000000004,0.04209472701947596,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.6,0.22342554565981207,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.8000000000000003,0.40331849073157167,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.0,0.5693264099027965,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.2,0.7101266429426726,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.4,0.8163206212923397,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.6000000000000005,0.8810938850174661,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.800000000000001,0.9006900941696713,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.0,0.8746659214342999,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.2,0.8059093509109101,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.4,0.7004207592382938,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.6000000000000005,0.5668730201011264,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.800000000000001,0.4159825519768831,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.0,0.2597366083347622,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.2,0.11053224131692964,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.4,0.019711461384242762,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.6000000000000005,0.12040450481441835,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.800000000000001,0.1830398087346577,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.0,0.20179621577943727,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.2,0.17394788715709492,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.4,0.10005131429315144,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.6000000000000005,0.016102983623767664,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.800000000000001,0.16777019463319043,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.0,0.3457419084911719,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.200000000000001,0.5390124973284737,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.4,0.7355731142165628,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.6,0.9232764666274474,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.8,1.0907104456583658,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.0,1.2280181755528068,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.200000000000001,1.3276059658638772,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.4,1.3846887368546044,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.600000000000001,1.3976341653869828,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.8,1.3680812261764048,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.0,1.3008249488936034,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.200000000000001,1.203475920467572,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.4,1.0859191405901127,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.600000000000001,0.959611139905202,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.8,0.8367657763595171,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.0,0.7294870181709195,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.200000000000001,0.6489107429874457,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.4,0.6044168712179444,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.600000000000001,0.6029680625791903,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.8,0.6486221062418053,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.0,0.7422526800490575,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.200000000000001,0.8814982359042749,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.4,1.060942454680344,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.600000000000001,1.2725131716241889,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.8,1.5060710840235312,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.0,1.7501460289203514,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.200000000000001,1.9927681230310759,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.4,2.2223343355229996,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.600000000000001,2.428448592655696,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.8,2.60267546379831,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.0,2.7391537077163615,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.200000000000001,2.8350260177766877,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.4,2.8906544730298696,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.600000000000001,2.909606535577817,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.8,2.898412835897418,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.0,2.866114284321615,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.200000000000001,2.823631075218984,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.4,2.7829988390342457,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.600000000000001,2.756526643010026,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.8,2.7559370730743207,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.0,2.791549855714124,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.2,2.8715673157633472,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.400000000000002,3.001512643379235,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.6,3.1838609874430728,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.8,3.4178895889060326,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.0,3.699757504810066,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.2,4.0228090723862895,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.400000000000002,4.378079294801323,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.6,4.754964935385454,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.8,5.142013311510949,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.0,5.527772422174187,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.2,5.901641718186856,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.400000000000002,6.254662836085822,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.6,6.5801939620286145,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.8,6.874419856136932,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.0,7.136661350047006,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.200000000000003,7.369462485986082,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.400000000000002,7.578449366556321,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.6,7.771971093335889,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.8,7.960548724718277,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.0,8.156171869787904,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.200000000000003,8.371493380645111,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.400000000000002,8.618979839102646,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.6,8.91007864200663,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.8,9.254461254205712,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.0,9.659396711280849,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.200000000000003,10.129300110875171,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.400000000000002,10.665488302501517,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.6,11.26616016861615,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.8,11.926602844725155,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.0,12.639609099951718,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.200000000000003,13.396076043215377,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.400000000000002,14.185742407879143,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.6,14.998011819563143,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.8,15.82280336852996,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.0,16.651368920993566,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.200000000000003,17.47701904426902,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.400000000000002,18.2957060103325,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.6,19.106422606399246,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.8,19.91138868246071,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.0,20.71601255827634,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.200000000000003,21.528630509158376,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.400000000000002,22.360043401336064,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.6,23.222884022867586,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.8,24.13086072368919,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.0,25.09793177964802,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.200000000000003,26.137469804985283,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.400000000000002,27.261476208995425,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.6,28.479902080904466,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.8,29.800124253668702,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.0,31.2266141908753,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.200000000000003,32.76082355701881,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.400000000000002,34.40129485645102,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.6,36.14398946671032,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.8,37.98280989513623,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.0,39.910279260309395,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.200000000000003,41.91832982845394,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.400000000000002,43.99914471513655,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.6,46.145993143377446,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.8,48.35400019249725,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.0,50.620796732694984,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.200000000000003,52.9470038751822,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.400000000000002,55.33651815562889,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.6,57.796577957578876,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.8,60.33760735022221,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.0,62.97284944176858,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.200000000000003,65.7178163988411,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.400000000000002,68.58959638099748,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.6,71.60606785447669,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.8,74.78507835460466,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.0,78.14364729542629,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.200000000000003,81.69725069721264,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.400000000000002,85.45923984610228,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.6,89.44043633686444,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.8,93.6489333656475,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.0,98.09011843578924,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.200000000000003,102.76691686808847,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.400000000000002,107.68023979452623,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.6,112.8296057845821,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.8,118.21389294293957,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.0,123.83216910418513,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.2,129.68454229319485,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.4,135.772972298225,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.6,142.10198710916683,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.800000000000004,148.67925489545493,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.0,155.51597263876135,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.2,162.62704574619607,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.4,170.03104800425095,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.6,177.7499670156761,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.800000000000004,185.80875566448933,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.0,194.23472407942126,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.2,203.0568180210486,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.4,212.3048377915628,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.6,222.0086560738409,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.800000000000004,232.19749324258638,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.0,242.89930465125417,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.2,254.14032647582926,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.4,265.9448154597375,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.6,278.3350041590907,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.800000000000004,291.3312780152721,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.0,304.95256487485165,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.2,319.2169125587918,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.4,334.14221682672024,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.6,349.74705158599255,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.800000000000004,366.0515471939466,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.0,383.0782580505796,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.2,400.8529595147079,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.4,419.4053235240528,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.6,438.76942985841134,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.800000000000004,458.9840810351389,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.0,480.09290325936985,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.2,502.14423184217435,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.400000000000006,525.1907951127575,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.6,549.2892250331174,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.800000000000004,574.4994354175983,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.0,600.8839188895872,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.2,628.5070186644409,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.400000000000006,657.4342306264374,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.6,687.7315953512503,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.800000000000004,719.4652337420625,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.0,752.7010646904308,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.2,787.504726504641,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.400000000000006,823.9417192801926,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.6,862.0777612198285,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.800000000000004,901.979339225891,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.0,943.7144214347552,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.2,987.3532877568831,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.400000000000006,1032.969424945217,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.6,1080.6404328943484,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.800000000000004,1130.4488846638326,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.0,1182.4830807842013,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.2,1236.83765032057,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.400000000000006,1293.6139472791751,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.6,1352.9202227515218,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.800000000000004,1414.871577492149,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.0,1479.589694623088,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.2,1547.2023791205477,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.400000000000006,1617.8429157377152,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.6,1691.6492899249865,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.800000000000004,1768.7633224767847,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.0,1849.3297826145945,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.2,1933.4955411317917,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.400000000000006,2021.4087536941254,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.6,2113.218159379343,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.800000000000004,2209.0725017496698,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.0,2309.1201037927112,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.2,2413.5085353827217,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.400000000000006,2522.384397220025,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.6,2635.893189333114,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.800000000000004,2754.179178895436,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.0,2877.3851962927843,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.2,3005.6523585688956,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.400000000000006,3139.1195656217537,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.6,3277.9227148093382,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.800000000000004,3422.193604257861,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.0,3572.0583992468382,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.2,3727.635664090989,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.400000000000006,3889.0338949633197,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.6,4056.3485125226503,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.800000000000004,4229.65839248953,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.0,4409.021865420121,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.2,4594.472232952937,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.400000000000006,4786.01294921641,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.6,4983.612440495089,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.800000000000004,5187.198638736814,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.0,5396.653477641252,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.2,5611.807346326475,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.400000000000006,5832.433696316398,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.6,6058.243979444358,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.800000000000004,6288.88308639166,,
+0,Two-stream growth rates,line,"Grid, 2D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.0,6523.925522473753,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,1.0,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.2,0.9761160507754891,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.4,0.9024244086929892,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.6000000000000001,0.7847886267819516,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.8,0.6303775888985154,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.0,0.4531241320333249,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.2000000000000002,0.2597974215749213,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.4000000000000001,0.06764996429282885,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.6,0.11329288535273424,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.8,0.26307140551332214,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.0,0.37870498205170106,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.2,0.4531342524120033,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.4000000000000004,0.4810954966405245,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.6,0.4564534370991134,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.8000000000000003,0.38393053494275475,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.0,0.27517540189338985,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.2,0.13421641678446358,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.4000000000000004,0.030009786979895193,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.6,0.20892181648404382,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.8000000000000003,0.3894363909260293,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.0,0.5518250829563437,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.2,0.6932989926186606,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.4,0.8014613497812297,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.6000000000000005,0.8690353477827489,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.800000000000001,0.8918064929810099,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.0,0.8691916668479213,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.2,0.8018246194636176,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.4,0.694029112365287,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.6000000000000005,0.5666579024158216,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.800000000000001,0.420104815447976,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.0,0.265943557534657,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.2,0.11571617228132276,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.4,0.016964867329674425,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.6000000000000005,0.11104931570511652,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.800000000000001,0.17910597968573053,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.0,0.19993187045793093,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.2,0.17448549775750108,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.4,0.10532887068049647,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.6000000000000005,0.0022651051157442257,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.800000000000001,0.14989902473306332,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.0,0.3267008618583855,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.200000000000001,0.5175771467218458,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.4,0.7098762763273215,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.6,0.8955064796565823,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.8,1.069056521200578,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.0,1.2082948719053779,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.200000000000001,1.3140006517725686,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.4,1.373976476750816,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.600000000000001,1.3923440591053817,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.8,1.3668789857263275,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.0,1.3089547765445382,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.200000000000001,1.2147240413871516,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.4,1.0932106881469486,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.600000000000001,0.9618756602255599,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.8,0.837560391459163,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.0,0.729777428823848,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.200000000000001,0.6422532577124423,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.4,0.5920746344341294,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.600000000000001,0.583474530803263,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.8,0.6214779499583131,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.0,0.7145894710779862,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.200000000000001,0.8453243792662238,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.4,1.0209754195229566,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.600000000000001,1.2260901400865407,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.8,1.4576298357670894,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.0,1.6989594421211862,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.200000000000001,1.9441574394767664,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.4,2.1730538313122514,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.600000000000001,2.384742064596432,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.8,2.5633166839750436,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.0,2.700993444206301,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.200000000000001,2.802282181560255,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.4,2.8607550713446117,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.600000000000001,2.8796812904579454,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.8,2.86854074840335,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.0,2.835262519941914,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.200000000000001,2.7859911123810464,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.4,2.74263832406603,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.600000000000001,2.7125287258550337,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.8,2.7034958791975914,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.0,2.730270124933194,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.2,2.8014570707233277,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.400000000000002,2.922077768150958,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.6,3.0988515094800606,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.8,3.320706426333572,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.0,3.5971983254126836,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.2,3.9091380050718163,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.400000000000002,4.264164577816685,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.6,4.6393318320462,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.8,5.02437291613397,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.0,5.4133006078642065,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.2,5.788224497626801,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.400000000000002,6.14015342581248,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.6,6.465483502475438,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.8,6.756251548239314,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.0,7.014850907466277,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.200000000000003,7.2466325624906025,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.400000000000002,7.446925805786472,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.6,7.6332500430646855,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.8,7.809272635274445,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.0,7.991138273463513,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.200000000000003,8.193035013043724,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.400000000000002,8.426905142387188,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.6,8.699843094153076,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.8,9.027646687664397,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.0,9.419269549124786,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.200000000000003,9.87561044528956,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.400000000000002,10.396612534304802,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.6,10.986125467697999,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.8,11.633610439986485,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.0,12.335809527329323,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.200000000000003,13.077508038251317,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.400000000000002,13.852529318711035,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.6,14.655331465155696,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.8,15.46896061485922,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.0,16.280695434306747,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.200000000000003,17.087858923349216,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.400000000000002,17.891014491915666,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.6,18.678470613957312,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.8,19.461044659031757,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.0,20.23513008401653,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.200000000000003,21.02332441552399,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.400000000000002,21.827297131583222,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.6,22.665770311466186,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.8,23.53887126769348,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.0,24.47365326120518,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.200000000000003,25.474499953100835,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.400000000000002,26.56214026948787,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.6,27.754497533605353,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.8,29.036483523291768,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.0,30.417087925898475,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.200000000000003,31.911461343970753,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.400000000000002,33.51136436025963,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.6,35.20952875421956,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.8,36.995399326687675,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.0,38.877476026477,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.200000000000003,40.82796300563536,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.400000000000002,42.85458327739565,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.6,44.93779155139328,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.8,47.08105406581042,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.0,49.28234540596169,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.200000000000003,51.54182362083022,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.400000000000002,53.86683166396379,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.6,56.258148361379845,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.8,58.72110475620568,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.0,61.2694469797603,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.200000000000003,63.930397240898394,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.400000000000002,66.69951693038618,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.6,69.61271786475874,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.8,72.68936092397074,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.0,75.93475931594548,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.200000000000003,79.3895559354416,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.400000000000002,83.02715091423687,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.6,86.87653960743604,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.8,90.94785995532204,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.0,95.24804168804062,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.200000000000003,99.7786131771484,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.400000000000002,104.52397982488411,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.6,109.50992275085433,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.8,114.73200006377103,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.0,120.1650765937515,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.2,125.82179079354121,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.4,131.7217706000468,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.6,137.8473744170029,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.800000000000004,144.22381155486758,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.0,150.83733196330112,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.2,157.68750781336865,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.4,164.81942907188906,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.6,172.26711125224415,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.800000000000004,180.051309004063,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.0,188.21139549081178,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.2,196.68943736740258,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.4,205.57579856700067,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.6,214.93136322587847,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.800000000000004,224.75479573287035,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.0,235.09638400538088,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.2,245.9263401366999,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.4,257.2842364323448,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.6,269.2567921441361,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.800000000000004,281.7601183308588,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.0,294.87918798578363,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.2,308.5742843817518,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.4,322.9176699210755,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.6,337.9061219535309,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.800000000000004,353.5898180104726,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.0,369.90900274884655,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.2,386.9625744239592,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.4,404.8390248821733,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.6,423.4447859563594,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.800000000000004,442.87310726679044,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.0,463.1522232154677,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.2,484.2920374636995,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.400000000000006,506.36189628687646,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.6,529.4401253023508,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.800000000000004,553.592662956811,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.0,578.8134964868444,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.2,605.2398978332435,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.400000000000006,632.8804670474327,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.6,661.8451148327644,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.800000000000004,692.119063182786,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.0,723.8226870521844,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.2,757.0000054908744,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.400000000000006,791.7517817203437,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.6,828.0832161813275,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.800000000000004,866.0829069288467,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.0,905.8341884771645,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.2,947.335481049243,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.400000000000006,990.7391940406753,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.6,1036.0254703232233,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.800000000000004,1083.328206092467,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.0,1132.7390108833297,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.2,1184.2244911228508,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.400000000000006,1238.0158643688526,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.6,1294.1751740984018,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.800000000000004,1352.7629717367292,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.0,1413.8880132125032,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.2,1477.7089843213273,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.400000000000006,1544.3522662930097,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.6,1613.8561778520977,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.800000000000004,1686.4534003857668,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.0,1762.2286151948854,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.2,1841.3005161499475,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.400000000000006,1923.8113572358227,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.6,2009.8639772839126,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.800000000000004,2099.5850235004395,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.0,2193.1903237942042,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.2,2290.760443692655,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.400000000000006,2392.4298915686886,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.6,2498.286336578784,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.800000000000004,2608.4062647995165,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.0,2723.0703710146504,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.2,2842.236228313739,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.400000000000006,2966.118780559515,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.6,3094.818570442396,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.800000000000004,3228.4069505729553,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.0,3367.018501714684,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.2,3510.7377052926886,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.400000000000006,3659.6819831084626,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.6,3813.832454844265,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.800000000000004,3973.4972609887905,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.0,4138.332404993164,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.2,4308.618703998952,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.400000000000006,4484.432277711999,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.6,4665.560866312992,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.800000000000004,4851.878417688754,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.0,5043.651474592203,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.2,5240.748138881405,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.400000000000006,5442.641524930055,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.6,5649.556053056865,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.800000000000004,5860.791811632396,,
+0,Two-stream growth rates,line,"Tensor train, 6D",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.0,6076.448569184312,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,1.0,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.2,0.9681168252341096,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.4,0.8916777286228543,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.6000000000000001,0.7704620226177142,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.8,0.6125727341090796,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.0,0.43275417362423474,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.2000000000000002,0.24164592872649238,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.4000000000000001,0.054373954680081465,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.6,0.11947952742637796,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),1.8,0.2643901407883485,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.0,0.3675132514514832,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.2,0.42689517028207397,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.4000000000000004,0.4397080699646282,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.6,0.4062437520345504,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),2.8000000000000003,0.32848753925769225,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.0,0.21557644626342315,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.2,0.07587597698192557,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.4000000000000004,0.07579139981720197,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.6,0.22912739718772193,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),3.8000000000000003,0.37226646488058124,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.0,0.49190012750565376,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.2,0.5787425993969645,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.4,0.6283248544985155,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.6000000000000005,0.6394251799724501,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),4.800000000000001,0.6067078019362483,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.0,0.538529005533522,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.2,0.44002692866612225,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.4,0.3185971670210939,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.6000000000000005,0.18600349684534065,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),5.800000000000001,0.05375623081126732,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.0,0.06773495371596389,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.2,0.1686933349200155,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.4,0.24146200502633733,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.6000000000000005,0.2808827238556476,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),6.800000000000001,0.2796924477256094,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.0,0.24337569177656887,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.2,0.17209696321072673,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.4,0.0738461277833966,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.6000000000000005,0.0444111597902626,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),7.800000000000001,0.1726954655214969,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.0,0.3012897973512891,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.200000000000001,0.4172249827768213,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.4,0.5138174187644577,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.6,0.5845542298945873,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),8.8,0.6246376522345393,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.0,0.6293913794387899,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.200000000000001,0.6002361333089908,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.4,0.5412230459906118,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.600000000000001,0.4560557702048605,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),9.8,0.3541781103051137,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.0,0.24337698439379388,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.200000000000001,0.13435998844179628,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.4,0.03646988943493853,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.600000000000001,0.04448843208687704,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.8,0.09934802767061301,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.0,0.12364656907680072,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.200000000000001,0.117313212320472,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.4,0.07790296111691991,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.600000000000001,0.014616723201307196,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),11.8,0.07824543150943862,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.0,0.18083012581820435,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.200000000000001,0.29088043045805345,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.4,0.39606978560826245,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.600000000000001,0.4927869655531822,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),12.8,0.5745042404917766,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.0,0.6339440570672994,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.200000000000001,0.6681522336158761,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.4,0.674872641531569,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.600000000000001,0.6520064207586216,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),13.8,0.6050504598159887,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.0,0.5351675106250174,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.200000000000001,0.450519442719912,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.4,0.3589384284528465,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.600000000000001,0.2693980400080787,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),14.8,0.1881957053826842,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.0,0.12188681174724486,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.200000000000001,0.07746595378188496,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.4,0.05995953752633611,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.600000000000001,0.07004450198023131,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),15.8,0.10537894965490706,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.0,0.16476230127473016,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.2,0.2444497559685137,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.400000000000002,0.3340964698050556,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.6,0.4311531430808564,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),16.8,0.5257421134103714,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.0,0.6126669843632626,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.2,0.6887980250891993,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.400000000000002,0.7464005299759537,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.6,0.7818398314861491,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),17.8,0.7933071645925849,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.0,0.7792096231878644,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.2,0.7419802013869331,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.400000000000002,0.6866279325013399,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.6,0.618532180330359,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),18.8,0.5432380252494535,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.0,0.46808170354698275,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.200000000000003,0.3980074641285878,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.400000000000002,0.34273724965527297,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.6,0.3068237491943163,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),19.8,0.29304552269167145,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.0,0.3033349924754074,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.200000000000003,0.3376690058287411,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.400000000000002,0.39357426724769967,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.6,0.4665573309316767,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.8,0.5509075256293355,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.0,0.6421996487234317,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.200000000000003,0.7335171244037315,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.400000000000002,0.8182266507943585,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.6,0.8907120022573027,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),21.8,0.948484249467164,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.0,0.9852376924891655,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.200000000000003,1.001291781610359,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.400000000000002,0.9953200123036862,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.6,0.9710602405689092,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),22.8,0.9268589065243669,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.0,0.8714528238740403,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.200000000000003,0.8111624156720778,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.400000000000002,0.7503216457041771,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.6,0.6951131340931894,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),23.8,0.6529622984732494,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.0,0.6272515005160406,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.200000000000003,0.6215287833776046,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.400000000000002,0.6365501018436925,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.6,0.6725875542246513,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),24.8,0.7273580513110124,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.0,0.7969429228289,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.200000000000003,0.8782099785988291,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.400000000000002,0.9655558616852827,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.6,1.0538471191542929,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),25.8,1.13670134513167,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.0,1.2093405080512636,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.200000000000003,1.2696290734010445,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.400000000000002,1.3114345917560601,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.6,1.3347888439647337,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),26.8,1.339785480234648,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.0,1.3255204537695713,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.200000000000003,1.2946635517919038,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.400000000000002,1.25598827876451,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.6,1.211083997931933,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),27.8,1.1663815452202564,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.0,1.1278473225411216,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.200000000000003,1.1000911042829562,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.400000000000002,1.0871039383597862,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.6,1.0915088373859678,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),28.8,1.1152226880284202,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.0,1.1584122906459269,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.200000000000003,1.2180099967147846,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.400000000000002,1.290669021765759,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.6,1.373717722156654,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),29.8,1.462966687579558,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.0,1.5519091691016311,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.200000000000003,1.6370050630184296,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.400000000000002,1.712849845494692,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.6,1.7757921655457503,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.8,1.8232168772633626,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.0,1.853217389219327,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.200000000000003,1.8687676216183409,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.400000000000002,1.867422637669679,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.6,1.8560954275859218,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),31.8,1.8358473654288985,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.0,1.8117072218300678,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.2,1.7889752260708514,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.4,1.7701352922068125,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.6,1.7610226920654548,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),32.800000000000004,1.7638584608493735,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.0,1.7845663144813353,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.2,1.8204186986433202,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.4,1.8731052484414121,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.6,1.941445075163313,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),33.800000000000004,2.019871520489977,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.0,2.109698237213608,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.2,2.2045785881214126,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.4,2.299694434474827,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.6,2.3929781228219267,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),34.800000000000004,2.4794857214473605,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.0,2.552589680079623,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.2,2.615182652024523,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.4,2.6639369592241873,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.6,2.7006528421176657,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),35.800000000000004,2.7215412127789933,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.0,2.7315183417907667,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.2,2.732142511052221,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.4,2.7314125112564134,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.6,2.7287915899415895,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.800000000000004,2.731077363957635,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.0,2.739018781913553,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.2,2.7599343576367676,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.4,2.792918118657562,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.6,2.8402239741171256,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),37.800000000000004,2.905597713150965,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.0,2.986724127566185,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.2,3.0825773005817383,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.400000000000006,3.188858269769372,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.6,3.3011836544710844,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),38.800000000000004,3.4191842239200443,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.0,3.536040269845201,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.2,3.641612766226774,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.400000000000006,3.736590023549274,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.6,3.8232207708305426,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.800000000000004,3.8955027853320305,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.0,3.9530472109068087,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.2,4.000866930268525,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.400000000000006,4.0390802285685465,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.6,4.072089789791568,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.800000000000004,4.099646743676698,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.0,4.1275520407726205,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.2,4.161417787057425,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.400000000000006,4.202118451454164,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.6,4.254348847783472,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),41.800000000000004,4.316447132352478,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.0,4.391463453129084,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.2,4.482613226881871,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.400000000000006,4.594298864826027,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.6,4.716913473880089,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),42.800000000000004,4.8398332320862405,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.0,4.97522654441445,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.2,5.1153504577758735,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.400000000000006,5.25069107172518,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.6,5.380870567216166,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),43.800000000000004,5.505517781898903,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.0,5.621987940621647,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.2,5.733569447834963,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.400000000000006,5.835164392041938,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.6,5.925150230695869,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),44.800000000000004,6.014634236523331,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.0,6.082044681577386,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.2,6.155766760298971,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.400000000000006,6.216465164182387,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.6,6.2987040922241535,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),45.800000000000004,6.385119078022153,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.0,6.487597681707106,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.2,6.60100771134682,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.400000000000006,6.717302743164696,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.6,6.847775278222348,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),46.800000000000004,6.993127299462022,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.0,7.161888414399941,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.2,7.328998688169574,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.400000000000006,7.489002847499246,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.6,7.66412789864767,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),47.800000000000004,7.836705615085181,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.0,8.004060617674773,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.2,8.154106257124702,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.400000000000006,8.319553547959336,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.6,8.467463420768992,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),48.800000000000004,8.63863394417854,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.0,8.804704685671584,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.2,8.950923942474901,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.400000000000006,9.091308680466016,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.6,9.218442674059684,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),49.800000000000004,9.363824193643552,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.0,9.497711533359608,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.2,9.649338155949096,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.400000000000006,9.825449876324981,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.6,9.997978448059454,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.800000000000004,10.18775444343026,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),51.0,10.379590773968635,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),51.2,10.590042479107131,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),51.400000000000006,10.803644695106312,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),51.6,11.04215048388997,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),51.800000000000004,11.275211844440392,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),52.0,11.517253775822468,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),52.2,11.750596749436546,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),52.400000000000006,11.989401646758541,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),52.6,12.222927747748932,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),52.800000000000004,12.413434975990711,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),53.0,12.625278308503537,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),53.2,12.818686813459362,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),53.400000000000006,13.078079043345667,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),53.6,13.316522360773416,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),53.800000000000004,13.558299656465653,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),54.0,13.779560713859691,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),54.2,13.995672393166025,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),54.400000000000006,14.248908472143427,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),54.6,14.53197697151304,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),54.800000000000004,14.824686767818582,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),55.0,15.103258391017103,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),55.2,15.350102963384302,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),55.400000000000006,15.642149927162981,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),55.6,15.912926283353757,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),55.800000000000004,16.231508114767472,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),56.0,16.551171207019745,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),56.2,16.849724878254648,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),56.400000000000006,17.147728875195167,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),56.6,17.511113806836676,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),56.800000000000004,17.845014436844536,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),57.0,18.19200902804243,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),57.2,18.55986207077825,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),57.400000000000006,18.865414137405008,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),57.6,19.22513286165047,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),57.800000000000004,19.546117173850277,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),58.0,19.824028992456316,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),58.2,20.132009139375203,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),58.400000000000006,20.498167056523958,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),58.6,20.897135431731297,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),58.800000000000004,21.174242626316584,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),59.0,21.466224625889563,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),59.2,21.770283027830317,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),59.400000000000006,22.093025379141665,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),59.6,22.454985427768698,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),59.800000000000004,22.918080492638897,,
+0,Two-stream growth rates,line,"same, wave along
+the diagonal",Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),60.0,23.425455500913966,,
+0,Two-stream growth rates,line,,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),39.0,45.0,,
+0,Two-stream growth rates,line,,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),54.0,1331.8527744389232,,
+0,Two-stream growth rates,line,,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),36.0,0.22,,
+0,Two-stream growth rates,line,,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),54.0,1.175967798339388,,
+0,Two-stream growth rates,xtick,0,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,0.0,,
+0,Two-stream growth rates,xtick,10,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),10.0,0.0,,
+0,Two-stream growth rates,xtick,20,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),20.0,0.0,,
+0,Two-stream growth rates,xtick,30,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),30.0,0.0,,
+0,Two-stream growth rates,xtick,40,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),40.0,0.0,,
+0,Two-stream growth rates,xtick,50,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),50.0,0.0,,
+0,Two-stream growth rates,xtick,60,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),60.0,0.0,,
+0,Two-stream growth rates,ytick,$\mathdefault{10^{-2}}$,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,0.01,,
+0,Two-stream growth rates,ytick,$\mathdefault{10^{0}}$,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,1.0,,
+0,Two-stream growth rates,ytick,$\mathdefault{10^{2}}$,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,100.0,,
+0,Two-stream growth rates,ytick,$\mathdefault{10^{4}}$,Time ($\omega_\mathrm{p}^{-1}$),Mode amplitude (relative),0.0,10000.0,,

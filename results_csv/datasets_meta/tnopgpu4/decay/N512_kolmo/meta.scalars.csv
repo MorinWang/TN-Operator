@@ -1,0 +1,11 @@
+key,value
+N,512
+nu,0.001
+t0,30.0
+dt_save,0.05
+nframes,65
+kp,6.0
+maps,True
+kf,4
+alpha,0.1
+slope,

@@ -1,0 +1,15 @@
+flowmap_s0 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method flowmap --name flowmap_s0 --seed 0
+direct_s0 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method direct --name direct_s0 --seed 0
+disp_s0 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method disp --name disp_s0 --seed 0
+flowmap_s1 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method flowmap --name flowmap_s1 --seed 1
+direct_s1 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method direct --name direct_s1 --seed 1
+disp_s1 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method disp --name disp_s1 --seed 1
+flowmap_s2 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method flowmap --name flowmap_s2 --seed 2
+direct_s2 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method direct --name direct_s2 --seed 2
+disp_s2 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method disp --name disp_s2 --seed 2
+flowmap_nrt_s0 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 18 --method flowmap --name flowmap_nrt_s0 --seed 0 --dt 0 --stride 1
+flowmap_free_s0 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method flowmap --name flowmap_free_s0 --seed 0 --free 1
+disp_plain_s0 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method disp --name disp_plain_s0 --seed 0 --base none
+ar_s0 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method ar --name ar_s0 --seed 0 --ckpt 1
+ar_s1 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method ar --name ar_s1 --seed 1 --ckpt 1
+ar_s2 | OCEAN_RESULTS=/root/tnop/results/ocean/v2 ../venv/bin/python ocean_train.py --epochs 12 --method ar --name ar_s2 --seed 2 --ckpt 1

@@ -1,0 +1,15 @@
+key,value
+args.N,4096
+args.models[0],lag_Nc64_K4_n384_s0
+args.models[1],lag_Nc64_K4_n384_s1
+args.models[2],lag_Nc64_K4_n384_s2
+args.tag,dye_N4096_c
+args.ics[0],disk
+args.ics[1],stripes
+args.ics[2],blobs
+args.steps,16
+args.out,/root/tnop/results/b2d
+args.snap,lag_Nc64_K4_s0
+N,4096
+kappa,1.9485996734004258e-06
+Sc,256.59452109394505

@@ -1,0 +1,12 @@
+while [ ! -f /root/tnop/data/kolmo/N1024_test/meta.json ]; do sleep 30; done
+/root/tnop/venv/bin/python b2d_train.py --name fnoL_s0 --model fno --width 64 --modes 32 --chunks 2 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoL_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSmix_s0 --model fno --width 32 --modes 24 --mixres 128 256 512 --max_pix 2100000 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSmix_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSaug_s0 --model fno --width 32 --modes 24 --aug_shift --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSaug_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoL_lr3e-4_s0 --model fno --width 64 --modes 32 --chunks 2 --lr 3e-4 --seed 0 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoL_lr3e-4_s0.out 2>&1
+/root/tnop/venv/bin/python b2d_pick_lr.py fnoL "--model fno --width 64 --modes 32 --chunks 2" C >> ../logs/b2d/pick_lr.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSmix_s1 --model fno --width 32 --modes 24 --mixres 128 256 512 --max_pix 2100000 --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSmix_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSmix_s2 --model fno --width 32 --modes 24 --mixres 128 256 512 --max_pix 2100000 --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSmix_s2.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSmix_s3 --model fno --width 32 --modes 24 --mixres 128 256 512 --max_pix 2100000 --seed 3 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSmix_s3.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSmix_s4 --model fno --width 32 --modes 24 --mixres 128 256 512 --max_pix 2100000 --seed 4 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSmix_s4.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSaug_s1 --model fno --width 32 --modes 24 --aug_shift --seed 1 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSaug_s1.out 2>&1
+/root/tnop/venv/bin/python b2d_train.py --name fnoSaug_s2 --model fno --width 32 --modes 24 --aug_shift --seed 2 --val /root/tnop/data/decay/N256_val > ../logs/b2d/fnoSaug_s2.out 2>&1

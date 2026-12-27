@@ -1,0 +1,14 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Reference,line,,,,46.08,46.08,,
+0,Reference,line,,,,238.07999999999998,46.08,,
+0,Reference,image,Fig2_h_image1.csv,,,-0.5,-0.5,768.0,768.0
+1,Flow-map operator,image,Fig2_h_image2.csv,,,-0.5,-0.5,768.0,768.0
+2,Difference,image,Fig2_h_image3.csv,,,-0.5,-0.5,768.0,768.0
+3,Frozen flow,image,Fig2_h_image4.csv,,,-0.5,-0.5,768.0,768.0
+4,Difference,image,Fig2_h_image5.csv,,,-0.5,-0.5,768.0,768.0
+5,,xtick,0,Dye,,0.0,0.0,,
+5,,xtick,1,Dye,,1.0,0.0,,
+5,,image,Fig2_h_image6.csv,Dye,,0,0,1,1
+6,,xtick,0,Difference,,0.0,0.0,,
+6,,xtick,1,Difference,,1.0,0.0,,
+6,,image,Fig2_h_image7.csv,Difference,,0,0,1,1

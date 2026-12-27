@@ -1,0 +1,7 @@
+key,value
+what,relative L2 difference between the float32 and the float64 grid runs ts_obl_d2_dense_N64 and ts_obl_d2_dense_N64_f64 at the saved steps
+diff.50,1.529035569354537e-07
+diff.100,1.4904270548354994e-07
+diff.150,1.6622168537033663e-07
+diff.200,2.2050481333527632e-07
+diff.250,1.6551270423957818e-07

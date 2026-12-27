@@ -1,0 +1,4 @@
+N=256: bonds of sample 0 at 1e-2 [4, 16, 62, 61, 23, 9, 4]; cut after fused site 4
+  chi= 16 rel. trunc. error identity 0.0539 | shared orth 0.0539 | orth 0.0533 | perm 0.0539 | ctrl-1 0.0516 | ctrl-2 0.0435 | ctrl-3 0.0233 | perm-ctrl-3 0.0539
+  chi= 32 rel. trunc. error identity 0.0169 | shared orth 0.0169 | orth 0.0169 | perm 0.0169 | ctrl-1 0.0166 | ctrl-2 0.0155 | ctrl-3 0.0095 | perm-ctrl-3 0.0169
+  chi= 48 rel. trunc. error identity 0.0069 | shared orth 0.0069 | orth 0.0069 | perm 0.0069 | ctrl-1 0.0068 | ctrl-2 0.0066 | ctrl-3 0.0046 | perm-ctrl-3 0.0069

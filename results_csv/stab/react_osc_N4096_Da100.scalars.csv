@@ -1,0 +1,15 @@
+key,value
+args.N,4096
+args.state,qtt
+args.maps,lag
+args.ckpt,lag_Nc64_K4
+args.Da,100.0
+args.rank,192
+args.chi,192
+args.eps,
+args.steps,16
+args.seed,2000
+args.tag,osc_N4096_Da100
+args.form,c
+N,4096
+evals_per_step,5271200

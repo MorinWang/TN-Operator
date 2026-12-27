@@ -1,0 +1,11 @@
+tt_true_L10 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 10 --maps true --state qtt --rank 256 --eps 1e-3 --tag tt_true_L10
+dense_true_L10 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 10 --maps true --state dense --tag dense_true_L10
+tt_true_L12 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 12 --maps true --state qtt --rank 256 --eps 1e-3 --tag tt_true_L12
+dense_true_L12 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 12 --maps true --state dense --tag dense_true_L12
+tt_true_L14 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 14 --maps true --state qtt --rank 256 --eps 1e-3 --tag tt_true_L14
+tt_true_L16 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 16 --maps true --state qtt --rank 256 --eps 1e-3 --tag tt_true_L16
+dense_true_L14 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 14 --maps true --state dense --tag dense_true_L14
+tt_flowmap_L16 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 16 --maps flowmap --state qtt --rank 256 --eps 1e-3 --tag tt_flowmap_L16
+tt_true_L18 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 18 --maps true --state qtt --rank 256 --eps 1e-3 --tag tt_true_L18
+tt_true_L12_r384 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 12 --maps true --state qtt --rank 384 --eps 1e-3 --tag tt_true_L12_r384
+tt_true_L12_r128 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_tt.py --L 12 --maps true --state qtt --rank 128 --eps 1e-3 --tag tt_true_L12_r128

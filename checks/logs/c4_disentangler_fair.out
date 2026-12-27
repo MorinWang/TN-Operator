@@ -1,0 +1,12 @@
+(a) whole-QTT relative error vs total parameters (mean over 6 test snapshots)
+  chi=  8  identity err 0.5039 params   1312 | ctrl-3 err 0.5015 params   1312+7680 gates =   8992
+  chi= 12  identity err 0.3185 params   2720 | ctrl-3 err 0.3171 params   2720+7680 gates =  10400
+  chi= 16  identity err 0.1733 params   4640 | ctrl-3 err 0.1733 params   4640+7680 gates =  12320
+  chi= 24  identity err 0.0978 params   8224 | ctrl-3 err 0.0975 params   8224+7680 gates =  15904
+  chi= 32  identity err 0.0596 params  12832 | ctrl-3 err 0.0592 params  12832+7680 gates =  20512
+  chi= 48  identity err 0.0217 params  25120 | ctrl-3 err 0.0213 params  25120+7680 gates =  32800
+  chi= 64  identity err 0.0031 params  41504 | ctrl-3 err 0.0023 params  41504+7680 gates =  49184
+(b) compressibility of the fitted gate field at chi=16 (sample 0)
+  normalised singular values of (G_b - I) over blocks: [1.    0.294 0.279 0.269 0.267 0.26  0.255 0.246 0.246 0.244 0.24  0.235]  rank@1e-1: 62  rank@1e-2: 64
+(c) permutation gates initialised by rounding the orthogonal solution
+  chi= 16 cut error: identity 0.0539 | orth ctrl-3 0.0233 | rounded perm 0.0910 | refined perm 0.0910

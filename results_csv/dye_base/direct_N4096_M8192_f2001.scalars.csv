@@ -1,0 +1,11 @@
+key,value
+args.N,4096
+args.M,8192
+args.seed,2001
+args.mixtag,dns_dense_N4096_f2001
+args.cfl,0.8
+args.out,/root/tnop/results/dye_base
+args.mix,/root/tnop/results/mix
+N,4096
+M,8192
+kappa,1.9485996734004258e-06

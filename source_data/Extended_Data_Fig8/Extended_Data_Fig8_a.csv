@@ -1,0 +1,15 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"Grid, $\mathbf{32^{6}}$",xtick,0,Position $x_1$,Velocity $v_1$,0.0,0.0,,
+0,"Grid, $\mathbf{32^{6}}$",xtick,4π,Position $x_1$,Velocity $v_1$,12.566370614359172,0.0,,
+0,"Grid, $\mathbf{32^{6}}$",ytick,−6,Position $x_1$,Velocity $v_1$,0.0,-6.0,,
+0,"Grid, $\mathbf{32^{6}}$",ytick,0,Position $x_1$,Velocity $v_1$,0.0,0.0,,
+0,"Grid, $\mathbf{32^{6}}$",ytick,6,Position $x_1$,Velocity $v_1$,0.0,6.0,,
+0,"Grid, $\mathbf{32^{6}}$",image,Extended_Data_Fig8_a_image1.csv,Position $x_1$,Velocity $v_1$,0,-6.0,12.566370614359172,12.0
+1,"Tensor train, $\mathbf{1{,}024^{6}}$",xtick,0,Position $x_1$,,0.0,0.0,,
+1,"Tensor train, $\mathbf{1{,}024^{6}}$",xtick,4π,Position $x_1$,,12.566370614359172,0.0,,
+1,"Tensor train, $\mathbf{1{,}024^{6}}$",image,Extended_Data_Fig8_a_image2.csv,Position $x_1$,,0,-6.0,12.566370614359172,12.0
+2,"Time 20, zoom × 8",image,Extended_Data_Fig8_a_image3.csv,,,5.497787143782138,1.2421875,1.5707963267948966,1.5
+3,,ytick,−6,,,1.0,-0.0006000000000000001,,
+3,,ytick,0,,,1.0,0.0,,
+3,,ytick,6,,,1.0,0.0006000000000000001,,
+3,,image,Extended_Data_Fig8_a_image4.csv,,,0,-0.0006000000000000001,1,0.0012000000000000001

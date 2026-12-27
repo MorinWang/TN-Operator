@@ -1,0 +1,25 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Time 0,xtick,0,Position $x_1$,Velocity $v_1$,0.0,0.0,,
+0,Time 0,xtick,10π,Position $x_1$,Velocity $v_1$,31.41592653589793,0.0,,
+0,Time 0,ytick,−7,Position $x_1$,Velocity $v_1$,0.0,-7.0,,
+0,Time 0,ytick,0,Position $x_1$,Velocity $v_1$,0.0,0.0,,
+0,Time 0,ytick,7,Position $x_1$,Velocity $v_1$,0.0,7.0,,
+0,Time 0,image,Extended_Data_Fig7_a_image1.csv,Position $x_1$,Velocity $v_1$,0,-7.0,31.41592653589793,14.0
+1,Time 30,xtick,0,Position $x_1$,,0.0,0.0,,
+1,Time 30,xtick,10π,Position $x_1$,,31.41592653589793,0.0,,
+1,Time 30,image,Extended_Data_Fig7_a_image2.csv,Position $x_1$,,0,-7.0,31.41592653589793,14.0
+2,Time 40,xtick,0,Position $x_1$,,0.0,0.0,,
+2,Time 40,xtick,10π,Position $x_1$,,31.41592653589793,0.0,,
+2,Time 40,image,Extended_Data_Fig7_a_image3.csv,Position $x_1$,,0,-7.0,31.41592653589793,14.0
+3,Time 50,xtick,0,Position $x_1$,,0.0,0.0,,
+3,Time 50,xtick,10π,Position $x_1$,,31.41592653589793,0.0,,
+3,Time 50,image,Extended_Data_Fig7_a_image4.csv,Position $x_1$,,0,-7.0,31.41592653589793,14.0
+4,,ytick,0,,Distribution,1.0,0.0,,
+4,,ytick,0.08,,Distribution,1.0,0.07973583787679672,,
+4,,image,Extended_Data_Fig7_a_image5.csv,,Distribution,0,0,1,0.07973583787679672
+5,"Time 50, tensor train",xtick,0,Position $x_1$,,0.0,0.0,,
+5,"Time 50, tensor train",xtick,10π,Position $x_1$,,31.41592653589793,0.0,,
+5,"Time 50, tensor train",image,Extended_Data_Fig7_a_image6.csv,Position $x_1$,,0,-7.0,31.41592653589793,14.0
+6,Tensor train minus grid,xtick,0,Position $x_1$,,0.0,0.0,,
+6,Tensor train minus grid,xtick,10π,Position $x_1$,,31.41592653589793,0.0,,
+6,Tensor train minus grid,image,Extended_Data_Fig7_a_image7.csv,Position $x_1$,,0,-7.0,31.41592653589793,14.0

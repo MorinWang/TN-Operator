@@ -1,0 +1,8 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"65,536 × 65,536 points",image,Extended_Data_Fig6_l_image1.csv,,,-0.5,-0.5,512.0,512.0
+1,Zoom × 8,image,Extended_Data_Fig6_l_image2.csv,,,-0.5,-0.5,512.0,512.0
+2,Zoom × 64,image,Extended_Data_Fig6_l_image3.csv,,,-0.5,-0.5,512.0,512.0
+3,"Zoom × 1,024",image,Extended_Data_Fig6_l_image4.csv,,,-0.5,-0.5,64.0,64.0
+4,,xtick,0,Dye,,0.0,0.0,,
+4,,xtick,1,Dye,,1.0,0.0,,
+4,,image,Extended_Data_Fig6_l_image5.csv,Dye,,0,0,1,1

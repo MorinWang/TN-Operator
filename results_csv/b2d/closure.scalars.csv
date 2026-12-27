@@ -1,0 +1,4 @@
+key,value
+kolmo.N256_test.N,256
+kolmo.N256_test.nu,0.001
+kolmo.N256_test.dt,0.2

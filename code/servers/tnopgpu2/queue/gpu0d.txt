@@ -1,0 +1,15 @@
+../venv/bin/python reaction.py --N 4096 --state qtt --rank 192 --chi 192 --Da 1 --tag osc_N4096_Da1 > ../logs/react_osc_N4096_Da1.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --rank 192 --chi 192 --Da 10 --tag osc_N4096_Da10 > ../logs/react_osc_N4096_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --rank 192 --chi 192 --Da 100 --tag osc_N4096_Da100 > ../logs/react_osc_N4096_Da100.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --rank 256 --chi 256 --Da 10 --tag osc_N16384_Da10 > ../logs/react_osc_N16384_Da10.out 2>&1
+../venv/bin/python reaction.py --N 65536 --state qtt --rank 256 --chi 256 --Da 10 --tag osc_N65536_Da10 > ../logs/react_osc_N65536_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --form a --rank 256 --chi 256 --Da 1 --tag osa256_N4096_Da1 > ../logs/react_osa256_N4096_Da1.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --form a --rank 256 --chi 256 --Da 10 --tag osa256_N4096_Da10 > ../logs/react_osa256_N4096_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --form a --rank 256 --chi 256 --Da 100 --tag osa256_N4096_Da100 > ../logs/react_osa256_N4096_Da100.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --form a --rank 384 --chi 384 --Da 1 --tag osa384_N4096_Da1 > ../logs/react_osa384_Da1.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --form a --rank 384 --chi 384 --Da 10 --tag osa384_N4096_Da10 > ../logs/react_osa384_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --form a --rank 384 --chi 384 --Da 100 --tag osa384_N4096_Da100 > ../logs/react_osa384_Da100.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --form a --rank 512 --chi 512 --Da 1 --tag osa512_N4096_Da1 > ../logs/react_osa512_Da1.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --form a --rank 256 --chi 256 --Da 10 --tag osa256_N16384_Da10 > ../logs/react_osa256_N16384.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --form a --rank 384 --chi 384 --Da 10 --tag osa384_N16384_Da10 > ../logs/react_osa384_N16384.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --form a --rank 512 --chi 512 --Da 10 --tag osa512_N16384_Da10 > ../logs/react_osa512_N16384.out 2>&1

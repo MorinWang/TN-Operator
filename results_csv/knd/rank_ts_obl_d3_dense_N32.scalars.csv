@@ -1,0 +1,6 @@
+key,value
+tag,ts_obl_d3_dense_N32
+eps[0],0.01
+eps[1],0.001
+eps[2],0.0001
+eps[3],1e-05

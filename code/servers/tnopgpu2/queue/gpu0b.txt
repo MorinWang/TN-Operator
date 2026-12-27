@@ -1,0 +1,30 @@
+../venv/bin/python train.py --model lag --name lagA --epochs 60 --log_every 10 > ../logs/train_lagA.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps dns --state dense --tag dns_dense_N4096 > ../logs/mix_dns_dense_N4096.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state dense --tag lag_dense_N4096 > ../logs/mix_lag_dense_N4096.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state qtt --rank 128 --chi 128 --tag os_N4096_c128 > ../logs/mix_os_N4096_c128.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state qtt --rank 128 --chi 128 --scheme sq --tag sq_N4096_c128 > ../logs/mix_sq_N4096_c128.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag os_N4096_c256 > ../logs/mix_os_N4096_c256.out 2>&1
+../venv/bin/python mixing.py --N 4096 --maps lag --ckpt lagA --state qtt --rank 64 --chi 64 --tag os_N4096_c64 > ../logs/mix_os_N4096_c64.out 2>&1
+../venv/bin/python analyze_mix.py > ../logs/analyze_mix.out 2>&1
+../venv/bin/python mixing.py --N 16384 --maps lag --ckpt lagA --state dense --tag lag_dense_N16384 > ../logs/mix_lag_dense_N16384.out 2>&1
+../venv/bin/python mixing.py --N 16384 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag os_N16384_c256 > ../logs/mix_os_N16384_c256.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 256 --chi 256 --tag os_N65536_c256 > ../logs/mix_os_N65536_c256.out 2>&1
+../venv/bin/python mixing.py --N 65536 --maps lag --ckpt lagA --state qtt --rank 384 --chi 384 --tag os_N65536_c384 > ../logs/mix_os_N65536_c384.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state dense --Da 1 --tag dense_N4096_Da1 > ../logs/react_dense_N4096_Da1.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --rank 192 --chi 192 --Da 1 --tag os_N4096_Da1 > ../logs/react_os_N4096_Da1.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state dense --Da 10 --tag dense_N4096_Da10 > ../logs/react_dense_N4096_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --rank 192 --chi 192 --Da 10 --tag os_N4096_Da10 > ../logs/react_os_N4096_Da10.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state dense --Da 100 --tag dense_N4096_Da100 > ../logs/react_dense_N4096_Da100.out 2>&1
+../venv/bin/python reaction.py --N 4096 --state qtt --rank 192 --chi 192 --Da 100 --tag os_N4096_Da100 > ../logs/react_os_N4096_Da100.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state dense --Da 10 --tag dense_N16384_Da10 > ../logs/react_dense_N16384_Da10.out 2>&1
+../venv/bin/python reaction.py --N 16384 --state qtt --rank 256 --chi 256 --Da 10 --tag os_N16384_Da10 > ../logs/react_os_N16384_Da10.out 2>&1
+../venv/bin/python render_tt.py os_N16384_c256 4 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N16384_c256 8 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N16384_c256 16 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c256 4 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c256 8 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c256 16 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c384 4 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c384 8 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python render_tt.py os_N65536_c384 16 6 >> ../logs/render_tt.out 2>&1
+../venv/bin/python analyze_mix.py > ../logs/analyze_mix2.out 2>&1

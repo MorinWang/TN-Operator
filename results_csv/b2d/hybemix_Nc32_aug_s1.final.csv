@@ -1,0 +1,4 @@
+key,dir,one
+0,/root/tnop/data/decay/N256_train,0.010566320037469268
+1,/root/tnop/data/decay/N512_train,0.017167006735689938
+2,/root/tnop/data/decay/N1024_train,0.028046890278346837

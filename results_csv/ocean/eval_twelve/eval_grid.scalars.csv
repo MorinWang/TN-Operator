@@ -1,0 +1,17 @@
+key,value
+leads[0],3
+leads[1],7
+leads[2],14
+slots,"fwd day 1..14, then bwd lead 3,7,14"
+classes,"all, eddy-energy quartile 1 (calm) .. 4 (energetic)"
+n_dates.all,948
+n_dates.gulf,474
+n_dates.kuro,474
+seeds.frozen[0],frozen
+seeds.damped[0],damped
+seeds.clim[0],clim
+seeds.qg[0],qg
+seeds.flowmap_w64[0],flowmap_w64_s0
+seeds.flowmap_w64[1],flowmap_w64_s1
+seeds.flowmap_w64[2],flowmap_w64_s2
+seeds.flowmap_w64[3],flowmap_w64_s3

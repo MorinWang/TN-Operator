@@ -1,0 +1,4 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Grid,image,Extended_Data_Fig9_d_image1.csv,Position $x_1$,Velocity $v_1$,-0.5,-0.5,128.0,128.0
+1,Low rank,image,Extended_Data_Fig9_d_image2.csv,Position $x_1$,,-0.5,-0.5,128.0,128.0
+2,Tensor train,image,Extended_Data_Fig9_d_image3.csv,Position $x_1$,,-0.5,-0.5,128.0,128.0

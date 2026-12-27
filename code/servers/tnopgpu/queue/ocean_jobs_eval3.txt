@@ -1,0 +1,6 @@
+eval_grid_v3 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py grid --stride 2
+eval_examples_v3 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py examples --date 2025-03-01
+eval_drifter_v3 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py drifter
+eval_tracer_v3 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py tracer --date 2025-03-01 --scales 16,64
+eval_timing_v3 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py timing
+eval_tracer_multi_v3 | OCEAN_DATA=/root/tnop/data/ocean_full ../venv/bin/python ocean_eval.py tracer --date 2024-02-15,2024-05-25,2024-08-11,2024-11-16,2025-02-15,2025-05-16,2025-08-16,2025-11-16,2026-02-15,2026-05-09,2026-08-15,2026-11-16 --scales 16

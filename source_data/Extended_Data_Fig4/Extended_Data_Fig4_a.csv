@@ -1,0 +1,3 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"State of the grid, $128^4$ points",image,Extended_Data_Fig4_a_image1.csv,,,-0.5,-0.5,38.0,30.0
+1,Read along its field history,image,Extended_Data_Fig4_a_image2.csv,,,-0.5,-0.5,2048.0,2048.0

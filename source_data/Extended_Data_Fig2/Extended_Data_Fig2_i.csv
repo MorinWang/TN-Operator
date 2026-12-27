@@ -1,0 +1,45 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Splitting and form of the map,line,,,One-step error (%),-0.19,0.601629154386715,,
+0,Splitting and form of the map,line,,,One-step error (%),-0.19,0.6108086387601038,,
+0,Splitting and form of the map,line,,,One-step error (%),0.19,1.0234634133156608,,
+0,Splitting and form of the map,line,,,One-step error (%),0.19,1.0689387962121297,,
+0,Splitting and form of the map,line,,,One-step error (%),0.81,0.7026391256814319,,
+0,Splitting and form of the map,line,,,One-step error (%),0.81,0.7067157268310469,,
+0,Splitting and form of the map,line,,,One-step error (%),1.19,1.3121637887197175,,
+0,Splitting and form of the map,line,,,One-step error (%),1.19,1.3252926230865278,,
+0,Splitting and form of the map,line,,,One-step error (%),1.81,0.6276366728736389,,
+0,Splitting and form of the map,line,,,One-step error (%),1.81,0.6376321465329897,,
+0,Splitting and form of the map,line,,,One-step error (%),2.1899999999999995,1.2457927097349686,,
+0,Splitting and form of the map,line,,,One-step error (%),2.1899999999999995,1.277087144730556,,
+0,Splitting and form of the map,line,,,One-step error (%),2.8099999999999996,0.8134570949368131,,
+0,Splitting and form of the map,line,,,One-step error (%),2.8099999999999996,0.8462586976930547,,
+0,Splitting and form of the map,line,,,One-step error (%),3.1899999999999995,1.9662710844055327,,
+0,Splitting and form of the map,line,,,One-step error (%),3.1899999999999995,2.061677661431282,,
+0,Splitting and form of the map,xtick,"Strang
+(ref.)",,One-step error (%),0.0,0.0,,
+0,Splitting and form of the map,xtick,Lie,,One-step error (%),1.0,0.0,,
+0,Splitting and form of the map,xtick,"Free
+velocity",,One-step error (%),2.0,0.0,,
+0,Splitting and form of the map,xtick,"Free
+displ.",,One-step error (%),3.0,0.0,,
+0,Splitting and form of the map,ytick,0,,One-step error (%),0.0,0.0,,
+0,Splitting and form of the map,ytick,1,,One-step error (%),0.0,1.0,,
+0,Splitting and form of the map,ytick,2,,One-step error (%),0.0,2.0,,
+0,Splitting and form of the map,ytick,3,,One-step error (%),0.0,3.0,,
+0,Splitting and form of the map,ytick,4,,One-step error (%),0.0,4.0,,
+0,Splitting and form of the map,bar,,,One-step error (%),-0.37,0,0.36,0.6062188965734094
+0,Splitting and form of the map,bar,,,One-step error (%),0.009999999999999981,0,0.36000000000000004,1.0462011047638953
+0,Splitting and form of the map,bar,,,One-step error (%),0.6300000000000001,0,0.3599999999999999,0.7046774262562394
+0,Splitting and form of the map,bar,,,One-step error (%),1.01,0,0.3599999999999999,1.3187282059031227
+0,Splitting and form of the map,bar,,,One-step error (%),1.6300000000000001,0,0.3599999999999999,0.6326344097033143
+0,Splitting and form of the map,bar,,,One-step error (%),2.01,0,0.3599999999999999,1.2614399272327623
+0,Splitting and form of the map,bar,,,One-step error (%),2.63,0,0.3599999999999999,0.8298578963149339
+0,Splitting and form of the map,bar,,,One-step error (%),3.01,0,0.3599999999999999,2.0139743729184074
+0,Splitting and form of the map,segment,,,One-step error (%),-0.19,0.601629154386715,-0.19,0.6108086387601038
+0,Splitting and form of the map,segment,,,One-step error (%),0.19,1.0234634133156608,0.19,1.0689387962121297
+0,Splitting and form of the map,segment,,,One-step error (%),0.81,0.7026391256814319,0.81,0.7067157268310469
+0,Splitting and form of the map,segment,,,One-step error (%),1.19,1.3121637887197175,1.19,1.3252926230865278
+0,Splitting and form of the map,segment,,,One-step error (%),1.81,0.6276366728736389,1.81,0.6376321465329897
+0,Splitting and form of the map,segment,,,One-step error (%),2.1899999999999995,1.2457927097349686,2.1899999999999995,1.277087144730556
+0,Splitting and form of the map,segment,,,One-step error (%),2.8099999999999996,0.8134570949368131,2.8099999999999996,0.8462586976930547
+0,Splitting and form of the map,segment,,,One-step error (%),3.1899999999999995,1.9662710844055327,3.1899999999999995,2.061677661431282

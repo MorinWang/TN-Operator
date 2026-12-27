@@ -1,0 +1,79 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.3659657053556895,0.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,5.107025317856982,0.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.810838820412755,-0.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.715733649209142,-0.1,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.508020402863622,0.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.775980673730373,0.1,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.871904011815786,0.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.300655629296077,1.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,5.012050749302929,1.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.755397140979767,0.8,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.6938844956457615,1.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.5197779312729836,1.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,2.9791240257818714,2.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.5736455345849985,2.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.1910024117678404,1.8,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.3544166246429086,1.9,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.2725379802286625,2.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.260838147252798,2.1,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.303128737024963,2.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.363823531754856,3.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,5.120024850032682,3.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.858749872073531,2.8,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.704052861779928,2.9,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.491372453048825,3.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.787931684404612,3.1,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.86751408316195,3.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.6006992874030498,4.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.8252413258593055,4.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.7486623479053378,3.8,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.7066895428579301,3.9,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.6816072331275791,4.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.708489544922486,4.1,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.7194028643425554,4.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,5.769494474148487,5.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,6.872218716675309,5.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,6.258580507710576,4.8,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,6.458362890407443,4.9,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,6.232393579557538,5.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,6.162463314831257,5.1,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,6.4924826845526695,5.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.21099352126866,6.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,4.17880045214743,6.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.666408685967326,5.8,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.818706702440977,5.9,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.5907724406570196,6.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.4831679426133633,6.1,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,3.915429161861539,6.2,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.6062188965734094,0.0,,
+0,U-Net comes within 1.2× of the flow map,line,,One-step error at 256 × 256 (%),,0.6062188965734094,1.0,,
+0,U-Net comes within 1.2× of the flow map,xtick,1,One-step error at 256 × 256 (%),,1.0,0.0,,
+0,U-Net comes within 1.2× of the flow map,xtick,3,One-step error at 256 × 256 (%),,3.0,0.0,,
+0,U-Net comes within 1.2× of the flow map,xtick,10,One-step error at 256 × 256 (%),,10.0,0.0,,
+0,U-Net comes within 1.2× of the flow map,xtick,30,One-step error at 256 × 256 (%),,30.0,0.0,,
+0,U-Net comes within 1.2× of the flow map,ytick,"FNO, small",One-step error at 256 × 256 (%),,0.0,0.0,,
+0,U-Net comes within 1.2× of the flow map,ytick,"FNO, small,
+with shifts",One-step error at 256 × 256 (%),,0.0,1.0,,
+0,U-Net comes within 1.2× of the flow map,ytick,"FNO, large",One-step error at 256 × 256 (%),,0.0,2.0,,
+0,U-Net comes within 1.2× of the flow map,ytick,"FNO,
+mixed resolution",One-step error at 256 × 256 (%),,0.0,3.0,,
+0,U-Net comes within 1.2× of the flow map,ytick,U-Net,One-step error at 256 × 256 (%),,0.0,4.0,,
+0,U-Net comes within 1.2× of the flow map,ytick,"Coarse FNO 64²
++ upsampling",One-step error at 256 × 256 (%),,0.0,5.0,,
+0,U-Net comes within 1.2× of the flow map,ytick,"Coarse FNO 128²
++ upsampling",One-step error at 256 × 256 (%),,0.0,6.0,,
+0,U-Net comes within 1.2× of the flow map,bar,,One-step error at 256 × 256 (%),,0,-0.31,4.736495511606336,0.62
+0,U-Net comes within 1.2× of the flow map,bar,,One-step error at 256 × 256 (%),,0,0.69,4.656353189299503,0.6200000000000001
+0,U-Net comes within 1.2× of the flow map,bar,,One-step error at 256 × 256 (%),,0,1.69,3.276384780183435,0.6200000000000001
+0,U-Net comes within 1.2× of the flow map,bar,,One-step error at 256 × 256 (%),,0,2.69,4.741924190893769,0.6200000000000001
+0,U-Net comes within 1.2× of the flow map,bar,,One-step error at 256 × 256 (%),,0,3.69,0.7129703066311777,0.6200000000000001
+0,U-Net comes within 1.2× of the flow map,bar,,One-step error at 256 × 256 (%),,0,4.6899999999999995,6.320856595411898,0.6200000000000001
+0,U-Net comes within 1.2× of the flow map,bar,,One-step error at 256 × 256 (%),,0,5.6899999999999995,3.6948969867080446,0.6200000000000001
+0,U-Net comes within 1.2× of the flow map,segment,,One-step error at 256 × 256 (%),,4.3659657053556895,0.0,5.107025317856982,0.0
+0,U-Net comes within 1.2× of the flow map,segment,,One-step error at 256 × 256 (%),,4.300655629296077,1.0,5.012050749302929,1.0
+0,U-Net comes within 1.2× of the flow map,segment,,One-step error at 256 × 256 (%),,2.9791240257818714,2.0,3.5736455345849985,2.0
+0,U-Net comes within 1.2× of the flow map,segment,,One-step error at 256 × 256 (%),,4.363823531754856,3.0,5.120024850032682,3.0
+0,U-Net comes within 1.2× of the flow map,segment,,One-step error at 256 × 256 (%),,0.6006992874030498,4.0,0.8252413258593055,4.0
+0,U-Net comes within 1.2× of the flow map,segment,,One-step error at 256 × 256 (%),,5.769494474148487,5.0,6.872218716675309,5.0
+0,U-Net comes within 1.2× of the flow map,segment,,One-step error at 256 × 256 (%),,3.21099352126866,6.0,4.17880045214743,6.0

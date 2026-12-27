@@ -1,0 +1,15 @@
+flowmap_s0 | ../venv/bin/python ocean_train.py --method flowmap --name flowmap_s0 --seed 0 --epochs 12
+ar_s0 | ../venv/bin/python ocean_train.py --method ar --name ar_s0 --seed 0 --epochs 12 --ckpt 1
+direct_s0 | ../venv/bin/python ocean_train.py --method direct --name direct_s0 --seed 0 --epochs 12
+disp_s0 | ../venv/bin/python ocean_train.py --method disp --name disp_s0 --seed 0 --epochs 12
+flowmap_nrt_s0 | ../venv/bin/python ocean_train.py --method flowmap --name flowmap_nrt_s0 --seed 0 --dt 0 --stride 1 --epochs 17
+flowmap_s1 | ../venv/bin/python ocean_train.py --method flowmap --name flowmap_s1 --seed 1 --epochs 12
+direct_s1 | ../venv/bin/python ocean_train.py --method direct --name direct_s1 --seed 1 --epochs 12
+disp_s1 | ../venv/bin/python ocean_train.py --method disp --name disp_s1 --seed 1 --epochs 12
+ar_s1 | ../venv/bin/python ocean_train.py --method ar --name ar_s1 --seed 1 --epochs 12 --ckpt 1
+flowmap_s2 | ../venv/bin/python ocean_train.py --method flowmap --name flowmap_s2 --seed 2 --epochs 12
+direct_s2 | ../venv/bin/python ocean_train.py --method direct --name direct_s2 --seed 2 --epochs 12
+disp_s2 | ../venv/bin/python ocean_train.py --method disp --name disp_s2 --seed 2 --epochs 12
+ar_s2 | ../venv/bin/python ocean_train.py --method ar --name ar_s2 --seed 2 --epochs 12 --ckpt 1
+flowmap_free_s0 | ../venv/bin/python ocean_train.py --method flowmap --name flowmap_free_s0 --seed 0 --free 1 --epochs 12
+disp_plain_s0 | ../venv/bin/python ocean_train.py --method disp --name disp_plain_s0 --seed 0 --base none --epochs 12

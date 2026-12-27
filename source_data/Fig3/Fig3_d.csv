@@ -1,0 +1,11 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Observed currents,image,Fig3_d_image1.csv,,,-80.0,22.0,48.0,28.0
+0,Observed currents,image,Fig3_d_image2.csv,,,-80.0,22.0,48.0,28.0
+1,Flow-map operator,image,Fig3_d_image3.csv,,,-80.0,22.0,48.0,28.0
+1,Flow-map operator,image,Fig3_d_image4.csv,,,-80.0,22.0,48.0,28.0
+2,Frozen currents,image,Fig3_d_image5.csv,,,-80.0,22.0,48.0,28.0
+2,Frozen currents,image,Fig3_d_image6.csv,,,-80.0,22.0,48.0,28.0
+3,,ytick,−300,,Northward shift in 14 days (km),1.0,-300.0,,
+3,,ytick,0,,Northward shift in 14 days (km),1.0,0.0,,
+3,,ytick,300,,Northward shift in 14 days (km),1.0,300.0,,
+3,,image,Fig3_d_image7.csv,,Northward shift in 14 days (km),0,-300,1,600

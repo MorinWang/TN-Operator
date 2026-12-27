@@ -1,0 +1,4 @@
+N=256: sample-0 bonds at 1e-2: [4, 16, 62, 61, 23, 9, 4] | gate on fused sites 3,4
+  chi= 16 rel. trunc. error: identity 0.1711 | shared gate 0.1728 | per-sample 0.1598 (identity same 3: 0.1704)
+  chi= 32 rel. trunc. error: identity 0.0583 | shared gate 0.0588 | per-sample 0.0558 (identity same 3: 0.0580)
+  chi= 64 rel. trunc. error: identity 0.0000 | shared gate 0.0000 | per-sample 0.0000 (identity same 3: 0.0000)

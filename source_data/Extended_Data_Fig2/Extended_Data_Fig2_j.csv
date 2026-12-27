@@ -1,0 +1,35 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),-0.16,0.18436147120368673,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),-0.08,0.18495092866572804,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),0.0,0.18495581191082522,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),0.08,0.187458838539456,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),0.16,0.19145305241163868,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),0.84,0.3826380059754442,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),1.0,0.3801807883792918,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),1.16,0.3751919998506992,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),1.84,0.6055536299404807,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),2.0,0.6002180062480988,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),2.16,0.5893740820955173,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),3.0,0.11175508220606645,,
+0,Stream functions keep area,line,,,Mean |det − 1| of the map (%),4.0,0.16533470824615648,,
+0,Stream functions keep area,xtick,"Stream
+fn.",,Mean |det − 1| of the map (%),0.0,0.0,,
+0,Stream functions keep area,xtick,"Free
+vel.",,Mean |det − 1| of the map (%),1.0,0.0,,
+0,Stream functions keep area,xtick,"Free
+displ.",,Mean |det − 1| of the map (%),2.0,0.0,,
+0,Stream functions keep area,xtick,"Solver
+64²",,Mean |det − 1| of the map (%),3.0,0.0,,
+0,Stream functions keep area,xtick,"Frozen
+flow",,Mean |det − 1| of the map (%),4.0,0.0,,
+0,Stream functions keep area,ytick,0.0,,Mean |det − 1| of the map (%),0.0,0.0,,
+0,Stream functions keep area,ytick,0.2,,Mean |det − 1| of the map (%),0.0,0.2,,
+0,Stream functions keep area,ytick,0.4,,Mean |det − 1| of the map (%),0.0,0.4,,
+0,Stream functions keep area,ytick,0.6,,Mean |det − 1| of the map (%),0.0,0.6000000000000001,,
+0,Stream functions keep area,ytick,0.8,,Mean |det − 1| of the map (%),0.0,0.8,,
+0,Stream functions keep area,ytick,1.0,,Mean |det − 1| of the map (%),0.0,1.0,,
+0,Stream functions keep area,bar,,,Mean |det − 1| of the map (%),-0.31,0,0.62,0.18663602054626693
+0,Stream functions keep area,bar,,,Mean |det − 1| of the map (%),0.69,0,0.6200000000000001,0.37933693140181174
+0,Stream functions keep area,bar,,,Mean |det − 1| of the map (%),1.69,0,0.6200000000000001,0.598381906094699
+0,Stream functions keep area,bar,,,Mean |det − 1| of the map (%),2.69,0,0.6200000000000001,0.11175508220606645
+0,Stream functions keep area,bar,,,Mean |det − 1| of the map (%),3.69,0,0.6200000000000001,0.16533470824615648

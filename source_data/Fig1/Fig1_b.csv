@@ -1,0 +1,4 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"Dye on 4,096 × 4,096 points",image,Fig1_b_image1.csv,,,-0.5,-0.5,768.0,768.0
+1,Zoom × 8,image,Fig1_b_image2.csv,,,-0.5,-0.5,512.0,512.0
+2,Zoom × 64,image,Fig1_b_image3.csv,,,-0.5,-0.5,64.0,64.0

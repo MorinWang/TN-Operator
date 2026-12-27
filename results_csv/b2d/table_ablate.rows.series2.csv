@@ -1,0 +1,11 @@
+key,key2,i,runs
+N256_test,lag_Nc64_K4,0,lag_Nc64_K4_s0
+N256_test,lag_Nc64_K4,1,lag_Nc64_K4_s1
+N256_test,lag_Nc64_K4,2,lag_Nc64_K4_s2
+N256_test,lag_Nc64_K4,3,lag_Nc64_K4_s3
+N256_test,lag_Nc64_K4,4,lag_Nc64_K4_s4
+N1024_test,lag_Nc64_K4,0,lag_Nc64_K4_s0
+N1024_test,lag_Nc64_K4,1,lag_Nc64_K4_s1
+N1024_test,lag_Nc64_K4,2,lag_Nc64_K4_s2
+N1024_test,lag_Nc64_K4,3,lag_Nc64_K4_s3
+N1024_test,lag_Nc64_K4,4,lag_Nc64_K4_s4

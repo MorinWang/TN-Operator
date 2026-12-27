@@ -1,0 +1,13 @@
+key,value
+args.N,4096
+args.tag,e2e_N4096
+args.ckpt,lagA
+args.seed,2000
+args.steps,16
+args.out,/root/tnop/results/e2e
+args.models[0],operator
+args.models[1],coarse64
+args.models[2],frozen
+N,4096
+kappa,1.9485996734004258e-06
+Sc,256.59452109394505

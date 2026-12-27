@@ -1,0 +1,8 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"State of the grid, $32\times32$ points",image,Fig4_a_image1.csv,,,0,-7.0,31.41592653589793,14.0
+1,Its Fourier interpolant,image,Fig4_a_image2.csv,,,0,-7.0,31.41592653589793,14.0
+2,Read along its field history,image,Fig4_a_image3.csv,,,0,-7.0,31.41592653589793,14.0
+3,Resolved solution,image,Fig4_a_image4.csv,,,0,-7.0,31.41592653589793,14.0
+4,,ytick,0,,Distribution,1.0,0.0,,
+4,,ytick,0.2,,Distribution,1.0,0.19967259466648102,,
+4,,image,Fig4_a_image5.csv,,Distribution,0,0,1,0.19967259466648102

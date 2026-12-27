@@ -1,0 +1,10 @@
+key,value
+args.N,1024
+args.M,4096
+args.seed,2000
+args.cfl,0.8
+args.out,/root/tnop/results/dye_base
+args.mix,/root/tnop/results/mix
+N,1024
+M,4096
+kappa,3.117759477440681e-05

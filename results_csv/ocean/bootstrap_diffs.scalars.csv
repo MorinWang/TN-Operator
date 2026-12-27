@@ -1,0 +1,2 @@
+key,value
+method,"paired block bootstrap over 74 blocks of 30 forecast days (region x month), 2,000 resamplings, seeds averaged first; difference of mean 14-day separation (km), forward maps, all cells of the interior boxes"

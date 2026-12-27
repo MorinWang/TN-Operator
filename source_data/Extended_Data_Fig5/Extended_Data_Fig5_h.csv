@@ -1,0 +1,20 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",xtick,$64^4$,Grid,Wall time to time 24 (s),0.0,0.0,,
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",xtick,$256^4$,Grid,Wall time to time 24 (s),1.0,0.0,,
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",xtick,"$1{,}024^4$",Grid,Wall time to time 24 (s),2.0,0.0,,
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",ytick,1,Grid,Wall time to time 24 (s),0.0,1.0,,
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",ytick,10,Grid,Wall time to time 24 (s),0.0,10.0,,
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",ytick,100,Grid,Wall time to time 24 (s),0.0,100.0,,
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",ytick,"1,000",Grid,Wall time to time 24 (s),0.0,1000.0,,
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,Small steps,Grid,Wall time to time 24 (s),-0.4,0,0.2,150.30600547790527
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,Small steps,Grid,Wall time to time 24 (s),0.6,0,0.2,347.3945641517639
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,Small steps,Grid,Wall time to time 24 (s),1.5999999999999999,0,0.2,679.2566692829132
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Learned, 10 steps",Grid,Wall time to time 24 (s),-0.2,0,0.2,19.31536364555359
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Learned, 10 steps",Grid,Wall time to time 24 (s),0.8,0,0.2,40.31817173957825
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Learned, 10 steps",Grid,Wall time to time 24 (s),1.7999999999999998,0,0.2,66.83211588859558
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Learned, 20 steps",Grid,Wall time to time 24 (s),-1.3877787807814457e-17,0,0.20000000000000004,8.403756141662598
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Learned, 20 steps",Grid,Wall time to time 24 (s),1.0,0,0.20000000000000004,nan
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Learned, 20 steps",Grid,Wall time to time 24 (s),2.0,0,0.20000000000000004,22.162189960479736
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Coarse solver, 10 steps",Grid,Wall time to time 24 (s),0.20000000000000007,0,0.19999999999999996,19.668971061706543
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Coarse solver, 10 steps",Grid,Wall time to time 24 (s),1.2000000000000002,0,0.19999999999999996,40.03886342048645
+0,"10 times faster on $\mathbf{1{,}024^{4}}$",bar,"Coarse solver, 10 steps",Grid,Wall time to time 24 (s),2.1999999999999997,0,0.19999999999999996,65.53477501869202

@@ -1,0 +1,4 @@
+key,val_one_step.1e-3,val_one_step.3e-4,chosen,rule
+fnoS,0.048593148589134216,0.05537791270762682,1e-3,"lower final one-step error on N256_val, seed 0"
+unet,0.007223662978503853,0.009618327487260103,1e-3,"lower final one-step error on N256_val, seed 0"
+fnoL,0.03855808137450367,0.032350082998164,3e-4,"lower final one-step error on N256_val, seed 0"

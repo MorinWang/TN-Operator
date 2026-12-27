@@ -1,0 +1,2 @@
+key,value
+what,"16^6 diagnostics: difference from the grid run after every step, relative to the norm of the perturbation f - f_eq; tensor train, pairs layout. Tests: two-stream obl amplitude 1e-3 (A-O, grid run dg_dense) and linear Landau sum amplitude 0.01 (P-R, grid run dgl_dense); dt 0.2"

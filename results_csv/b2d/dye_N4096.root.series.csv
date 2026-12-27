@@ -1,0 +1,11 @@
+i,args.models
+0,lag_Nc64_K4_s0
+1,lag_Nc64_K4_s1
+2,lag_Nc64_K4_s2
+3,lag_Nc64_K4_s3
+4,lag_Nc64_K4_s4
+5,coarse32
+6,coarse64
+7,coarse128
+8,coarse64p
+9,lag0

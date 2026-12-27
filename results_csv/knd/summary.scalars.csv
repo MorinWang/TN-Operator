@@ -1,0 +1,9 @@
+key,value
+windows.linear[0],1.0
+windows.linear[1],20.0
+windows.strong_decay[0],0.5
+windows.strong_decay[1],5.5
+windows.strong_growth[0],20.0
+windows.strong_growth[1],40.0
+windows.twostream_small_amplitude[0],28.0
+windows.twostream_small_amplitude[1],44.0

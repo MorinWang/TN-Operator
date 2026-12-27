@@ -1,0 +1,2 @@
+key,value
+method,"5 warm-up steps, 20 timed steps, median (and minimum) of 5 repeats, torch.cuda.synchronize around the timed block, cudnn.benchmark on"

@@ -1,0 +1,6 @@
+i,seeds.ar,seeds.ar_w64,seeds.direct,seeds.direct_w64,seeds.disp_plain,seeds.disp,seeds.flowmap_free,seeds.flowmap_nrt,seeds.flowmap
+0,ar_s0,ar_w64_s0,direct_s0,direct_w64_s0,disp_plain_s0,disp_s0,flowmap_free_s0,flowmap_nrt_s0,flowmap_s0
+1,ar_s1,ar_w64_s1,direct_s1,direct_w64_s1,disp_plain_s1,disp_s1,flowmap_free_s1,flowmap_nrt_s1,flowmap_s1
+2,ar_s2,ar_w64_s2,direct_s2,direct_w64_s2,disp_plain_s2,disp_s2,flowmap_free_s2,flowmap_nrt_s2,flowmap_s2
+3,ar_s3,ar_w64_s3,direct_s3,direct_w64_s3,disp_plain_s3,disp_s3,flowmap_free_s3,flowmap_nrt_s3,flowmap_s3
+4,ar_s4,ar_w64_s4,direct_s4,direct_w64_s4,disp_plain_s4,disp_s4,flowmap_free_s4,flowmap_nrt_s4,flowmap_s4

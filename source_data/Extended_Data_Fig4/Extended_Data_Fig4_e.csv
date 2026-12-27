@@ -1,0 +1,24 @@
+axes,axes_title,kind,series,x_label,y_label,x,y,width_or_x1,height_or_y1
+0,"Four dimensions, time 50",xtick,"Grid
+32",,Difference from reference (%),0.0,0.0,,
+0,"Four dimensions, time 50",xtick,"Grid
+64",,Difference from reference (%),1.0,0.0,,
+0,"Four dimensions, time 50",xtick,"Grid
+128",,Difference from reference (%),2.0,0.0,,
+0,"Four dimensions, time 50",xtick,"Train
+linear",,Difference from reference (%),3.0,0.0,,
+0,"Four dimensions, time 50",xtick,"Train
+cubic",,Difference from reference (%),4.0,0.0,,
+0,"Four dimensions, time 50",ytick,0.1,,Difference from reference (%),0.0,0.1,,
+0,"Four dimensions, time 50",ytick,1,,Difference from reference (%),0.0,1.0,,
+0,"Four dimensions, time 50",ytick,10,,Difference from reference (%),0.0,10.0,,
+0,"Four dimensions, time 50",ytick,100,,Difference from reference (%),0.0,100.0,,
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),-0.36,0,0.36,25.72193520007894
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),-2.7755575615628914e-17,0,0.36000000000000004,14.861512682597287
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),0.64,0,0.3600000000000001,14.870426842919777
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),0.9999999999999999,0,0.3600000000000001,5.5690366978414065
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),1.6400000000000001,0,0.3600000000000001,8.726596724575701
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),2.6399999999999997,0,0.3599999999999999,26.252413518487433
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),3.0,0,0.3599999999999999,24.534505526738183
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),3.6399999999999997,0,0.3599999999999999,12.645303275733225
+0,"Four dimensions, time 50",bar,,,Difference from reference (%),3.9999999999999996,0,0.3600000000000003,2.873460770678114

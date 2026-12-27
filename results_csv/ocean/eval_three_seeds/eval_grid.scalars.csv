@@ -1,0 +1,27 @@
+key,value
+leads[0],3
+leads[1],7
+leads[2],14
+slots,"fwd day 1..14, then bwd lead 3,7,14"
+classes,"all, eddy-energy quartile 1 (calm) .. 4 (energetic)"
+n_dates.all,948
+n_dates.gulf,474
+n_dates.kuro,474
+seeds.frozen[0],frozen
+seeds.damped[0],damped
+seeds.clim[0],clim
+seeds.ar[0],ar_s0
+seeds.ar[1],ar_s1
+seeds.ar[2],ar_s2
+seeds.direct[0],direct_s0
+seeds.direct[1],direct_s1
+seeds.direct[2],direct_s2
+seeds.disp_plain[0],disp_plain_s0
+seeds.disp[0],disp_s0
+seeds.disp[1],disp_s1
+seeds.disp[2],disp_s2
+seeds.flowmap_free[0],flowmap_free_s0
+seeds.flowmap_nrt[0],flowmap_nrt_s0
+seeds.flowmap[0],flowmap_s0
+seeds.flowmap[1],flowmap_s1
+seeds.flowmap[2],flowmap_s2

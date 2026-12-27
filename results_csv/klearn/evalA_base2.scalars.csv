@@ -1,0 +1,17 @@
+key,value
+args.part,A
+args.Ms,"5,10,20"
+args.trajs,0-41
+args.variants,
+args.seeds,"0,1,2"
+args.tag,base2
+args.npts,500000
+args.starts,"0,20,40,60,80,100"
+args.coarse,"16,32"
+args.data,/root/tnop/data/klearn/test64
+args.skip,
+args.only,"coarse16l,coarse32l"
+args.nid,24
+args.save_remap,all
+args.load_remap,0
+args.merge,
